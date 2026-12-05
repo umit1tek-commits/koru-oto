@@ -716,3 +716,63 @@ main { overflow-x: clip; }
 .marquee { margin-left: 0; margin-right: 0; width: 100%; }
 .marquee__track { padding-left: 0; }
 .marquee { transform: rotate(-1.2deg) scale(1.03); }
+
+/* =========================================================
+   Alt çubuk: Yol Tarifi + Instagram animasyonları
+   ========================================================= */
+@media (max-width: 640px) {
+  /* YOL TARİFİ: zıplayan konum iğnesi + yerde yayılan halka */
+  .mobilebar a.mobilebar__map { background: rgba(66, 133, 244, .12); }
+  .mobilebar a.mobilebar__map svg { color: #5b9bff; animation: pinDrop 3.6s cubic-bezier(.3, 0, .3, 1) infinite; transform-origin: 50% 100%; position: relative; z-index: 1; }
+  .mobilebar a.mobilebar__map::before {
+    content: ""; position: absolute; top: 26px; left: 50%; width: 18px; height: 6px; margin-left: -9px;
+    border-radius: 50%; border: 2px solid rgba(91, 155, 255, .8);
+    animation: pinRipple 3.6s ease-out infinite; z-index: 0;
+  }
+
+  /* INSTAGRAM: renk geçişli zemin + nabız atan ikon */
+  .mobilebar a.mobilebar__ig {
+    background: linear-gradient(120deg, rgba(254, 218, 117, .14), rgba(214, 41, 118, .2), rgba(150, 47, 191, .2), rgba(79, 91, 213, .14));
+    background-size: 300% 300%;
+    animation: igFlow 6s ease-in-out infinite;
+  }
+  .mobilebar a.mobilebar__ig svg { color: #ff5fa2; animation: igBeat 3.6s ease-in-out infinite 1.2s; }
+  .mobilebar a.mobilebar__ig::before {
+    content: ""; position: absolute; inset: 0; border-radius: inherit; padding: 1.5px;
+    background: conic-gradient(from var(--ig-a, 0deg), #feda75, #fa7e1e, #d62976, #962fbf, #4f5bd5, #feda75);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor;
+    mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
+    opacity: .75; animation: igSpin 4s linear infinite;
+  }
+}
+@property --ig-a { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+@keyframes pinDrop {
+  0%, 55%, 100% { transform: translateY(0) scale(1); }
+  62% { transform: translateY(-7px) scale(1.05, .95); }
+  70% { transform: translateY(0) scale(1.08, .9); }
+  76% { transform: translateY(-3px) scale(1); }
+  82% { transform: translateY(0); }
+}
+@keyframes pinRipple { 0%, 66% { transform: scale(.4); opacity: 0; } 70% { opacity: 1; } 100% { transform: scale(2.2); opacity: 0; } }
+@keyframes igFlow { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+@keyframes igBeat { 0%, 70%, 100% { transform: scale(1); } 76% { transform: scale(1.22); } 82% { transform: scale(.95); } 88% { transform: scale(1.1); } 94% { transform: scale(1); } }
+@keyframes igSpin { to { --ig-a: 360deg; } }
+
+/* =========================================================
+   Mobil galeri: tüm kutular aynı boyut, afiş tam görünür
+   ========================================================= */
+@media (max-width: 640px) {
+  .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; columns: auto; }
+  .gallery__item, .gallery__item--tall {
+    aspect-ratio: 4 / 5; margin: 0; border-radius: 14px;
+    background: #111; isolation: isolate;
+  }
+  .gallery__item::before {
+    content: ""; position: absolute; inset: -12%; z-index: -1;
+    background: var(--img) center / cover no-repeat;
+    filter: blur(14px) brightness(.55) saturate(1.2);
+  }
+  .gallery__item img { width: 100%; height: 100%; object-fit: contain; }
+  .gallery__item:hover img { transform: none; }
+}
