@@ -1,0 +1,14 @@
+{
+  "name": "Koru Oto – LastikPark Extra",
+  "short_name": "Koru Oto",
+  "description": "Lastik, rot balans, mekanik servis ve araç bakımı · Kepez / Antalya",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0b0b0d",
+  "theme_color": "#e30613",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
