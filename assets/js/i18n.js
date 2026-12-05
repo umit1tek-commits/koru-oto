@@ -33,7 +33,7 @@ window.KORU_I18N = {
     'Koru,': ['car,', 'Auto,', 'авто,'],
     'Hayatını': ['Protect your', 'Schütze dein', 'Береги'],
     'Koru.': ['life.', 'Leben.', 'жизнь.'],
-    'Lastikten rot balansa, yağ değişiminden klima bakımına kadar aracınızın ihtiyaç duyduğu her şey tek çatı altında.': ['From tyres to wheel alignment, from oil changes to A/C service — everything your car needs under one roof.', 'Von Reifen bis Achsvermessung, vom Ölwechsel bis zum Klimaservice — alles, was Ihr Auto braucht, unter einem Dach.', 'От шин до развал-схождения, от замены масла до обслуживания кондиционера — всё, что нужно вашему автомобилю, в одном месте.'],
+    'Lastikten rot balansa, yağ değişiminden klima bakımına, periyodik araç bakımından mekanik tamire kadar aracınızın ihtiyaç duyduğu her şey tek çatı altında.': ['From tyres to wheel alignment, oil changes to A/C service, routine maintenance to mechanical repairs — everything your car needs under one roof.', 'Von Reifen bis Achsvermessung, vom Ölwechsel bis zum Klimaservice, von der Inspektion bis zur Reparatur — alles, was Ihr Auto braucht, unter einem Dach.', 'От шин до развал-схождения, от замены масла до обслуживания кондиционера, от планового ТО до ремонта — всё, что нужно вашему автомобилю, в одном месте.'],
     'Extra servis, extra hizmet, extra bakım.': ['Extra service, extra care, extra attention.', 'Extra Service, extra Leistung, extra Pflege.', 'Экстра-сервис, экстра-обслуживание, экстра-уход.'],
     'Servisi Ara': ['Call the Workshop', 'Werkstatt anrufen', 'Позвонить в сервис'],
     "WhatsApp'tan Randevu": ['Book via WhatsApp', 'Termin per WhatsApp', 'Запись через WhatsApp'],
