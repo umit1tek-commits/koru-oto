@@ -179,6 +179,10 @@ window.KORU_I18N = {
     'Extra servis, extra hizmet, extra bakım…': ['Extra service, extra care, extra attention…', 'Extra Service, extra Leistung, extra Pflege…', 'Экстра-сервис, экстра-обслуживание, экстра-уход…'],
     'Servis: 0538 358 66 36': ['Service: 0538 358 66 36', 'Service: 0538 358 66 36', 'Сервис: 0538 358 66 36'],
     'Lastik: 0505 028 07 70': ['Tyres: 0505 028 07 70', 'Reifen: 0505 028 07 70', 'Шины: 0505 028 07 70'],
+    'Aracınız emin ellerde.': ['Your car is in safe hands.', 'Ihr Auto ist in guten Händen.', 'Ваш автомобиль в надёжных руках.'],
+    'Randevu ve bilgi için hemen ulaşın.': ['Get in touch now for appointments and information.', 'Kontaktieren Sie uns für Termine und Infos.', 'Свяжитесь с нами для записи и консультации.'],
+    'Sayfalar': ['Pages', 'Seiten', 'Страницы'],
+    'Yukarı çık': ['Back to top', 'Nach oben', 'Наверх'],
     'Güvenle her yolda': ['Safe on every road', 'Sicher auf jeder Straße', 'Безопасно на любой дороге'],
     'Ara': ['Call', 'Anrufen', 'Звонок'],
 
