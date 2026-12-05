@@ -680,11 +680,6 @@ body.menu-open .mobilebar, body.menu-open .wa-float { opacity: 0; pointer-events
   /* WHATSAPP: zıplayan ikon + bildirim noktası */
   .mobilebar a.mobilebar__wa { background: rgba(37, 211, 102, .12); color: #fff; }
   .mobilebar a.mobilebar__wa svg { animation: waBounce 4s ease-in-out infinite; }
-  .mobilebar a.mobilebar__wa::before {
-    content: ""; position: absolute; top: 7px; left: calc(50% + 7px); width: 8px; height: 8px; border-radius: 50%;
-    background: #25d366; box-shadow: 0 0 0 0 rgba(37, 211, 102, .7);
-    animation: waPing 1.8s ease-out infinite;
-  }
 
   /* Diğerleri: basınca hafif parlama */
   .mobilebar a:not(.mobilebar__call):active { background: rgba(255, 255, 255, .08); }
@@ -703,7 +698,6 @@ body.menu-open .mobilebar, body.menu-open .wa-float { opacity: 0; pointer-events
   68%, 76%, 84% { transform: rotate(16deg); }
 }
 @keyframes waBounce { 0%, 70%, 100% { transform: translateY(0); } 76% { transform: translateY(-6px); } 82% { transform: translateY(0); } 88% { transform: translateY(-3px); } 94% { transform: translateY(0); } }
-@keyframes waPing { 0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, .7); } 80%, 100% { box-shadow: 0 0 0 8px rgba(37, 211, 102, 0); } }
 
 /* =========================================================
    Mobilde yatay kaymayı (sağa-sola çekince siyah boşluk) engelle
