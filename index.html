@@ -30,23 +30,211 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "AutoRepair",
-    "name": "Koru Oto – LastikPark Extra",
-    "slogan": "Aracını Koru, Hayatını Koru",
-    "url": "https://koruoto.com/",
-    "image": "https://koruoto.com/assets/img/dukkan.jpg",
-    "telephone": "+905383586636",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Yeşil Antalya San. Sit. 3189 Sk. 1. Blok No:17",
-      "addressLocality": "Kepez",
-      "addressRegion": "Antalya",
-      "addressCountry": "TR"
-    },
-    "geo": { "@type": "GeoCoordinates", "latitude": 36.9324766, "longitude": 30.6469405 },
-    "hasMap": "https://maps.app.goo.gl/rGv5ADNHbNZxJqmFA",
-    "sameAs": ["https://www.instagram.com/koruoto.antalya/"],
-    "employee": { "@type": "Person", "name": "İbrahim Koru", "jobTitle": "Otomotiv Teknikeri" }
+    "@graph": [
+      {
+        "@type": [
+          "AutoRepair",
+          "TireShop"
+        ],
+        "@id": "https://koruoto.com/#isletme",
+        "name": "Koru Oto – LastikPark Extra",
+        "alternateName": [
+          "Koru Oto",
+          "LastikPark Extra Koru Oto"
+        ],
+        "description": "Kepez / Antalya'da lastik satışı ve montajı, rot balans, mekanik servis, periyodik bakım, yağ değişimi, fren ve klima bakımı tek çatı altında.",
+        "slogan": "Aracını Koru, Hayatını Koru",
+        "url": "https://koruoto.com/",
+        "logo": "https://koruoto.com/icon-512.png",
+        "image": [
+          "https://koruoto.com/assets/img/dukkan.jpg",
+          "https://koruoto.com/assets/img/lastik.jpg",
+          "https://koruoto.com/assets/img/klima.jpg"
+        ],
+        "telephone": "+905383586636",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "customer service",
+            "name": "Servis Hattı",
+            "telephone": "+905383586636",
+            "areaServed": "TR",
+            "availableLanguage": [
+              "Turkish"
+            ]
+          },
+          {
+            "@type": "ContactPoint",
+            "contactType": "sales",
+            "name": "Lastik Hattı (WhatsApp)",
+            "telephone": "+905050280770",
+            "areaServed": "TR",
+            "availableLanguage": [
+              "Turkish"
+            ]
+          }
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Yeşil Antalya San. Sit. 3189 Sk. 1. Blok No:17",
+          "addressLocality": "Kepez",
+          "addressRegion": "Antalya",
+          "addressCountry": "TR"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 36.9324766,
+          "longitude": 30.6469405
+        },
+        "hasMap": "https://maps.google.com/?cid=11567875167734537735",
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Antalya"
+          },
+          {
+            "@type": "AdministrativeArea",
+            "name": "Kepez"
+          }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/koruoto.antalya/",
+          "https://maps.google.com/?cid=11567875167734537735"
+        ],
+        "founder": {
+          "@type": "Person",
+          "name": "İbrahim Koru",
+          "jobTitle": "Otomotiv Teknikeri"
+        },
+        "employee": {
+          "@type": "Person",
+          "name": "İbrahim Koru",
+          "jobTitle": "Otomotiv Teknikeri"
+        },
+        "knowsAbout": [
+          "Lastik Satışı ve Montaj",
+          "Rot – Balans",
+          "Mekanik Servis",
+          "Periyodik Araç Bakımı",
+          "Yağ Değişimi",
+          "Klima Bakımı ve Gaz Dolumu",
+          "Ön Takım Değişimi",
+          "Fren Balata Değişimi",
+          "Lastik Tamiri",
+          "Jant Doğrultma",
+          "Muayene (TÜV) Hazırlık"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Hizmetler",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Lastik Satışı ve Montaj",
+                "description": "Yazlık, kışlık ve dört mevsim lastik satışı ve montajı"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Rot – Balans",
+                "description": "Bilgisayarlı rot ayarı ve balans"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Mekanik Servis",
+                "description": "Motor, alt takım ve genel mekanik tamir"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Periyodik Araç Bakımı",
+                "description": "Yağ, filtre ve periyodik bakım"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Yağ Değişimi",
+                "description": "Motor yağı ve filtre değişimi"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Klima Bakımı ve Gaz Dolumu",
+                "description": "Klima gaz dolumu, polen filtresi ve ozon dezenfeksiyon"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Ön Takım Değişimi",
+                "description": "Ön düzen ve ön takım parçaları değişimi"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Fren Balata Değişimi",
+                "description": "Fren balata ve disk kontrolü, değişimi"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Lastik Tamiri",
+                "description": "Patlak lastik tamiri"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Jant Doğrultma",
+                "description": "Eğilmiş jant doğrultma"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Muayene (TÜV) Hazırlık",
+                "description": "Araç muayenesi öncesi kontrol ve hazırlık"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://koruoto.com/#website",
+        "url": "https://koruoto.com/",
+        "name": "Koru Oto",
+        "inLanguage": [
+          "tr",
+          "en",
+          "de",
+          "ru"
+        ],
+        "publisher": {
+          "@id": "https://koruoto.com/#isletme"
+        }
+      }
+    ]
   }
   </script>
 </head>
