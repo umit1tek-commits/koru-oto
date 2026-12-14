@@ -22,6 +22,8 @@ const I = {
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 const trDate = (iso) => new Date(iso + 'T12:00:00').toLocaleDateString('tr-TR', { day: 'numeric', month: 'long', year: 'numeric' });
 const words = (html) => html.replace(/<[^>]+>/g, ' ').replace(/&[a-z]+;/g, ' ').split(/\s+/).filter(Boolean).length;
+const webp = (src) => src.replace(/\.jpg$/, ".webp");
+const srcset = (src, w) => `${src.replace(/\.jpg$/, "-640.webp")} 640w, ${webp(src)} ${w}w`;
 const ld = (obj) => `<script type="application/ld+json">\n${JSON.stringify(obj, null, 2)}\n  </script>`;
 
 function head({ title, desc, url, image, type = 'website', schema }) {
@@ -54,11 +56,12 @@ function head({ title, desc, url, image, type = 'website', schema }) {
   <link rel="icon" href="/icon-192.png?v=2" type="image/png" sizes="192x192" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
   <link rel="manifest" href="/site.webmanifest?v=2" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;0,900;1,800;1,900&family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/assets/css/style.css" />
-  <link rel="stylesheet" href="/assets/css/blog.css" />
+  <link rel="preload" href="/assets/fonts/barlow-condensed-900-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/barlow-condensed-900-latin-ext.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="/assets/fonts/inter-400-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="stylesheet" href="/assets/css/fonts.css?v=20261214" />
+  <link rel="stylesheet" href="/assets/css/style.css?v=20261214" />
+  <link rel="stylesheet" href="/assets/css/blog.css?v=20261214" />
   ${ld(schema)}
 </head>`;
 }
@@ -220,7 +223,7 @@ ${header('blog')}
     <div class="container post">
       <article class="prose">
         <figure>
-          <img src="${p.image.src}" width="${p.image.w}" height="${p.image.h}" alt="${esc(p.image.alt)}" fetchpriority="high" style="max-height:560px;object-fit:cover" />
+          <img src="${webp(p.image.src)}" srcset="${srcset(p.image.src, p.image.w)}" sizes="(max-width: 1020px) 92vw, 760px" width="${p.image.w}" height="${p.image.h}" alt="${esc(p.image.alt)}" fetchpriority="high" style="max-height:560px;object-fit:cover" />
         </figure>
 ${p.body}
         <h2 id="sss">Sık sorulan sorular</h2>
@@ -229,7 +232,7 @@ ${p.faq.map(([q, a]) => `          <details><summary>${esc(q)}</summary><p>${esc
         </div>
 
         <div class="author">
-          <img src="/assets/img/ibrahim-koru.jpg" width="1086" height="1448" alt="İbrahim Koru, Otomotiv Teknikeri" loading="lazy" />
+          <img src="/assets/img/ibrahim-koru-640.webp" width="1086" height="1448" alt="İbrahim Koru, Otomotiv Teknikeri" loading="lazy" />
           <div>
             <small>Yazar</small>
             <b>İbrahim Koru</b>
@@ -318,7 +321,7 @@ ${header('blog')}
     </section>
     <div class="container bgrid">
 ${posts.map((p) => `      <a class="bcard" href="/blog/${p.slug}/">
-        <div class="bcard__img"><img src="${p.image.src}" width="${p.image.w}" height="${p.image.h}" alt="${esc(p.image.alt)}" loading="lazy" /></div>
+        <div class="bcard__img"><img src="${p.image.src.replace(/\.jpg$/, "-640.webp")}" width="${p.image.w}" height="${p.image.h}" alt="${esc(p.image.alt)}" loading="lazy" /></div>
         <div class="bcard__body">
           <span class="bcard__tag">${esc(p.tag)} · ${trDate(p.date)}</span>
           <h2>${esc(p.title)}</h2>
