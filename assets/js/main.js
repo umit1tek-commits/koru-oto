@@ -48,7 +48,7 @@
     if (m) { document.title = m.title; if (metaDesc) metaDesc.setAttribute('content', m.desc); }
     var code = document.querySelector('.lang__code');
     if (code) code.textContent = lang.toUpperCase();
-    document.querySelectorAll('.lang__menu [data-lang]').forEach(function (b) { b.setAttribute('aria-selected', String(b.dataset.lang === lang)); });
+    document.querySelectorAll('.lang__menu [data-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
     document.querySelectorAll('.sm__langs [data-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
     var bg = document.getElementById('burger');
     if (bg) bg.setAttribute('aria-label', T(bg.getAttribute('aria-expanded') === 'true' ? 'Menüyü kapat' : 'Menüyü aç'));
