@@ -862,3 +862,6 @@ img.hero__bg { position: absolute; inset: auto; top: -4%; left: -4%; width: 108%
 .hero__card.hero-in { animation-delay: .2s; }
 @keyframes heroIn { from { transform: translateY(18px); } to { transform: none; } }
 @media (prefers-reduced-motion: reduce) { .hero-in { animation: none; } }
+
+/* dil menüsü sistem fontu */
+.lang__menu button, .sm__langs button { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
