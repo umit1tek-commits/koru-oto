@@ -1,3 +1,5 @@
 .env*
 .claude/
 .git/
+tools/
+docs/
