@@ -2,22 +2,37 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://koruoto.com/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://koruoto.com/blog/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://koruoto.com/blog/antalya-oto-tamir/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <loc>https://koruoto.com/blog/antalya-lastikci/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://koruoto.com/blog/antalya-oto-klima/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://koruoto.com/blog/antalya-rot-balans/</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://koruoto.com/blog/antalya-oto-servis/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://koruoto.com/blog/antalya-oto-tamir/</loc>
+    <lastmod>2026-12-15</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

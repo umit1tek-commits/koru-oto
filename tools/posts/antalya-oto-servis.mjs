@@ -1,6 +1,7 @@
 export default {
   slug: 'antalya-oto-servis',
   date: '2026-12-14',
+  modified: '2026-12-15',
   tag: 'Servis Rehberi',
   title: "Antalya Oto Servis Rehberi: Kepez'de Doğru Araç Servisi Nasıl Seçilir?",
   metaTitle: 'Antalya Oto Servis Rehberi: Doğru Araç Servisi Seçimi',
@@ -88,7 +89,7 @@ Antalya'da iyi bir oto servis; yapacağı işlemi ve fiyatı <strong>işe başla
 
 <p>Antalya'nın sıcak ve uzun yazları, araç bakımında üç kalemi öne çıkarır:</p>
 <ul>
-<li><strong>Klima sistemi:</strong> Klima yılın büyük bölümünde çalıştığı için gaz kaybı, kirli polen filtresi ve kötü koku daha sık görülür. Yaz başlamadan önce yapılan bir <a href="/#klima">klima bakımı</a>, gaz dolumu ve ozon dezenfeksiyonu hem serinliği hem kabin havasını korur.</li>
+<li><strong>Klima sistemi:</strong> Klima yılın büyük bölümünde çalıştığı için gaz kaybı, kirli polen filtresi ve kötü koku daha sık görülür. Yaz başlamadan önce yapılan bir <a href="/#klima">klima bakımı</a>, gaz dolumu ve ozon dezenfeksiyonu hem serinliği hem kabin havasını korur. Ayrıntılar: <a href="/blog/antalya-oto-klima/">Antalya oto klima rehberi</a>.</li>
 <li><strong>Motor soğutma:</strong> Trafikte uzun süre rölantide kalan araçlarda antifriz seviyesi ve fan çalışması kritik hale gelir. Hararet göstergesindeki küçük bir yükselme bile ihmal edilmemelidir.</li>
 <li><strong>Lastikler:</strong> Sıcak asfalt lastiğin hamurunu daha hızlı yorar; yanlış hava basıncıyla birleşince düzensiz aşınma hızlanır. Ayda bir basınç kontrolü, Antalya'da lastik ömrünü belirgin şekilde uzatır.</li>
 </ul>
@@ -104,7 +105,7 @@ Antalya'da iyi bir oto servis; yapacağı işlemi ve fiyatı <strong>işe başla
 <li>Lastiğin iç veya dış kenarında düzensiz aşınma</li>
 <li>Direksiyonun düz giderken ortada durmaması</li>
 </ul>
-<p>Koru Oto bir LastikPark Extra noktası olduğu için <a href="/#hizmetler">lastik satışı ve montajı, rot ayarı ve balans</a> işlemleri, mekanik bakımla aynı çatı altında yapılır.</p>
+<p>Koru Oto bir LastikPark Extra noktası olduğu için <a href="/#hizmetler">lastik satışı ve montajı, rot ayarı ve balans</a> işlemleri, mekanik bakımla aynı çatı altında yapılır. Belirtileri ve kontrol aralığını <a href="/blog/antalya-rot-balans/">Antalya rot balans rehberimizde</a> bulabilirsiniz.</p>
 
 <h2 id="muayene">Muayene (TÜVTÜRK) öncesi servis kontrolü</h2>
 

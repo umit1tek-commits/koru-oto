@@ -1,6 +1,7 @@
 export default {
   slug: 'antalya-oto-tamir',
   date: '2026-12-14',
+  modified: '2026-12-15',
   tag: 'Tamir Rehberi',
   title: 'Antalya Oto Tamir: Güvenilir Tamirci Nasıl Seçilir, Hangi Arıza Neyi Anlatır?',
   metaTitle: 'Antalya Oto Tamir ve Güvenilir Tamirci Seçimi Rehberi',
@@ -102,7 +103,7 @@ Antalya'da oto tamir için güvenilir tamirci; arızayı <strong>kontrol etmeden
 <p>Yaz aylarında uzun süre trafikte bekleyen araçlarda motor soğutma sistemi zorlanır. Eksik antifriz, çalışmayan radyatör fanı ya da yorulmuş hortumlar hararete yol açabilir. Hararet göstergesi yükseldiğinde aracı güvenli bir yerde durdurup motorun soğumasını bekleyin; sıcak motorda radyatör kapağını kesinlikle açmayın. Aynı dönemde klima sisteminin de yoğun çalışması, gaz eksikliği ve kompresör yüküyle ilgili şikâyetleri artırır.</p>
 
 <h3>Lastik ve jant hasarları</h3>
-<p>Sıcak asfalt, düşük hava basıncıyla birleştiğinde lastik yanaklarında ısınma ve yorulma yapar. Sanayi bölgelerindeki ve şantiye çevrelerindeki yollarda çivi ve keskin cisimler nedeniyle patlak lastik sık görülür. Yanak kısmındaki kesik ve şişkinlikler tamir edilemez; bu durumda lastiğin değiştirilmesi gerekir. Sırt kısmındaki küçük delikler ise uygun yöntemle tamir edilebilir.</p>
+<p>Sıcak asfalt, düşük hava basıncıyla birleştiğinde lastik yanaklarında ısınma ve yorulma yapar. Sanayi bölgelerindeki ve şantiye çevrelerindeki yollarda çivi ve keskin cisimler nedeniyle patlak lastik sık görülür. Yanak kısmındaki kesik ve şişkinlikler tamir edilemez; bu durumda lastiğin değiştirilmesi gerekir. Sırt kısmındaki küçük delikler ise uygun yöntemle tamir edilebilir. Hangi hasarın onarılabildiğini <a href="/blog/antalya-lastikci/">Antalya lastikçi rehberimizde</a> anlattık.</p>
 
 <h3>Ön takım yıpranması</h3>
 <p>Kasis, çukur ve kaldırım darbeleri zamanla rotil, rot başı ve salıncak burçlarında boşluk oluşturur. İlk belirti genellikle çukurdan geçerken duyulan tok bir ses ve direksiyonda hafif boşluk hissidir. Zamanında yapılan ön takım değişimi, lastiklerin de düzensiz aşınmasını önler.</p>
@@ -127,7 +128,7 @@ Antalya'da oto tamir için güvenilir tamirci; arızayı <strong>kontrol etmeden
 <p>Motor, alt takım ve genel mekanik arızalarda önce şikâyet dinlenir, ilgili sistem kontrol edilir; tespit edilen arıza ve çözüm yolu size anlatıldıktan sonra işleme geçilir.</p>
 
 <h3>Fren ve ön takım</h3>
-<p>Fren balata değişimi, disk kontrolü ve ön takım parçalarının (rotil, rot başı, salıncak) değişimi yapılır. Ön takım işlemlerinin ardından rot ayarı kontrol edilir; böylece yeni parçalar düzgün çalışır, lastikler düzgün aşınır.</p>
+<p>Fren balata değişimi, disk kontrolü ve ön takım parçalarının (rotil, rot başı, salıncak) değişimi yapılır. Ön takım işlemlerinin ardından rot ayarı kontrol edilir; böylece yeni parçalar düzgün çalışır, lastikler düzgün aşınır. Ayrıntılar için <a href="/blog/antalya-rot-balans/">rot balans rehberine</a> bakabilirsiniz.</p>
 
 <h3>Lastik, rot ve balans</h3>
 <p>Koru Oto bir LastikPark Extra noktasıdır. Yazlık, kışlık ve dört mevsim <a href="/#hizmetler">lastik satışı ve montajı</a>, patlak lastik tamiri, rot ayarı, balans ve jant doğrultma aynı noktada yapılır. Lastik için doğrudan lastik hattımıza (0505 028 07 70) WhatsApp'tan yazabilirsiniz.</p>

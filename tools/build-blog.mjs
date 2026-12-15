@@ -344,7 +344,7 @@ const posts = [];
 for (const f of fs.readdirSync(dir).filter((f) => f.endsWith('.mjs')).sort()) {
   posts.push((await import(pathToFileURL(path.join(dir, f)).href)).default);
 }
-posts.sort((a, b) => (a.date < b.date ? 1 : -1));
+posts.sort((a, b) => b.date.localeCompare(a.date));
 
 fs.mkdirSync(path.join(ROOT, 'blog'), { recursive: true });
 fs.writeFileSync(path.join(ROOT, 'blog', 'index.html'), indexPage(posts));
