@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-oto-tamir',
   date: '2026-12-14',
-  modified: '2026-12-16',
+  modified: '2026-12-17',
   tag: 'Tamir Rehberi',
   title: 'Antalya Oto Tamir: Güvenilir Tamirci Nasıl Seçilir, Hangi Arıza Neyi Anlatır?',
   metaTitle: 'Antalya Oto Tamir ve Güvenilir Tamirci Seçimi Rehberi',
@@ -128,7 +128,7 @@ Antalya'da oto tamir için güvenilir tamirci; arızayı <strong>kontrol etmeden
 <p>Motor, alt takım ve genel mekanik arızalarda önce şikâyet dinlenir, ilgili sistem kontrol edilir; tespit edilen arıza ve çözüm yolu size anlatıldıktan sonra işleme geçilir. <a href="/blog/antalya-triger-degisimi/">Triger değişimi</a> ile <a href="/blog/antalya-baski-balata/">debriyaj ve baskı balata değişimi</a> de bu kapsamdadır.</p>
 
 <h3>Fren ve ön takım</h3>
-<p>Fren balata değişimi, disk kontrolü ve ön takım parçalarının (rotil, rot başı, salıncak) değişimi yapılır. Ön takım işlemlerinin ardından rot ayarı kontrol edilir; böylece yeni parçalar düzgün çalışır, lastikler düzgün aşınır. Ayrıntılar için <a href="/blog/antalya-rot-balans/">rot balans rehberine</a> bakabilirsiniz.</p>
+<p>Fren balata değişimi, disk kontrolü ve ön takım parçalarının (rotil, rot başı, salıncak) değişimi yapılır. Ön takım işlemlerinin ardından rot ayarı kontrol edilir; böylece yeni parçalar düzgün çalışır, lastikler düzgün aşınır. Ayrıntılar için <a href="/blog/antalya-fren-balata/">fren balata</a>, <a href="/blog/antalya-amortisor/">amortisör</a> ve <a href="/blog/antalya-rot-balans/">rot balans</a> rehberlerine bakabilirsiniz.</p>
 
 <h3>Lastik, rot ve balans</h3>
 <p>Koru Oto bir LastikPark Extra noktasıdır. Yazlık, kışlık ve dört mevsim <a href="/#hizmetler">lastik satışı ve montajı</a>, patlak lastik tamiri, rot ayarı, balans ve jant doğrultma aynı noktada yapılır. Lastik için doğrudan lastik hattımıza (0505 028 07 70) WhatsApp'tan yazabilirsiniz.</p>

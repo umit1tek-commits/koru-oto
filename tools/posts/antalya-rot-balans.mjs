@@ -1,6 +1,7 @@
 export default {
   slug: 'antalya-rot-balans',
   date: '2026-12-15',
+  modified: '2026-12-17',
   tag: 'Rot Balans Rehberi',
   title: "Antalya Rot Balans Rehberi: Ne Zaman Yapılır, Nasıl Anlaşılır, Fiyatı Ne Belirler?",
   metaTitle: 'Antalya Rot Balans: Belirtiler, Süre ve Fiyat',
@@ -81,7 +82,7 @@ Rot ayarı tekerleklerin <strong>açısını</strong>, balans ise lastik ve jant
 <p>Şu durumlarda ise kilometreyi beklemeyin:</p>
 <ul>
 <li>Derin bir çukura veya kaldırıma sert çarptıysanız</li>
-<li>Rot başı, rotil, salıncak veya amortisör değiştiyse</li>
+<li>Rot başı, rotil, salıncak veya <a href="/blog/antalya-amortisor/">amortisör</a> değiştiyse</li>
 <li>Yeni lastik taktırdıysanız (en azından balans)</li>
 <li>Araç kaza geçirdiyse</li>
 <li>İkinci el bir araç satın aldıysanız</li>
@@ -158,7 +159,7 @@ Rot ayarı tekerleklerin <strong>açısını</strong>, balans ise lastik ve jant
 <ul>
 <li>Araç çekiyorsa: önce lastik basıncı, sonra rot ayarı</li>
 <li>Belirli hızda titriyorsa: balans, geçmezse jant kontrolü</li>
-<li>Frende titriyorsa: fren diski kontrolü</li>
+<li>Frende titriyorsa: <a href="/blog/antalya-fren-balata/">fren diski ve balata</a> kontrolü</li>
 <li>Lastik tek kenardan bitiyorsa: ön takım kontrolü ve rot ayarı</li>
 <li>Belirti yoksa: yılda bir kontrol</li>
 </ul>

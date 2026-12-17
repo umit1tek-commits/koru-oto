@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-oto-servis',
   date: '2026-12-14',
-  modified: '2026-12-16',
+  modified: '2026-12-17',
   tag: 'Servis Rehberi',
   title: "Antalya Oto Servis Rehberi: Kepez'de Doğru Araç Servisi Nasıl Seçilir?",
   metaTitle: 'Antalya Oto Servis Rehberi: Doğru Araç Servisi Seçimi',
@@ -75,7 +75,7 @@ Antalya'da iyi bir oto servis; yapacağı işlemi ve fiyatı <strong>işe başla
 <li>Motor yağı ve yağ filtresi değişimi (ayrıntılar: <a href="/blog/antalya-yag-degisimi/">Antalya yağ değişimi rehberi</a>)</li>
 <li>Hava filtresi ve polen (kabin) filtresi kontrolü/değişimi</li>
 <li>Yakıt filtresi (özellikle dizel araçlarda) kontrolü</li>
-<li>Fren balata ve disk kalınlığı, fren hidroliği seviyesi</li>
+<li>Fren balata ve disk kalınlığı, fren hidroliği seviyesi (ayrıntılar: <a href="/blog/antalya-fren-balata/">Antalya fren balata rehberi</a>)</li>
 <li>Antifriz seviyesi ve radyatör hortumları</li>
 <li>Ön takım: rotil, rot başı, salıncak burçları</li>
 <li>Lastik diş derinliği, hava basıncı ve düzensiz aşınma</li>
