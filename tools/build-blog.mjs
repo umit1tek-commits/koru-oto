@@ -152,6 +152,7 @@ function footer() {
     <a href="${MAP}" target="_blank" rel="noopener" class="mobilebar__map">${I.map}<span>Yol Tarifi</span></a>
     <a href="${IG}" target="_blank" rel="noopener" class="mobilebar__ig">${I.ig}<span>Instagram</span></a>
   </nav>
+  <script src="/assets/js/takip.js?v=20261222" defer></script>
 </body>
 </html>
 `;
