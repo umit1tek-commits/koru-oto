@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-oto-servis',
   date: '2026-12-14',
-  modified: '2026-12-17',
+  modified: '2026-12-22',
   tag: 'Servis Rehberi',
   title: "Antalya Oto Servis Rehberi: Kepez'de Doğru Araç Servisi Nasıl Seçilir?",
   metaTitle: 'Antalya Oto Servis Rehberi: Doğru Araç Servisi Seçimi',
@@ -119,7 +119,7 @@ Antalya'da iyi bir oto servis; yapacağı işlemi ve fiyatı <strong>işe başla
 <li>Lastik diş derinliği ve hasar</li>
 <li>Egzoz emisyonu ve yağ kaçakları</li>
 </ul>
-<p>Servisimizde <a href="/#hizmetler">muayene hazırlık</a> kontrolü bu listeye göre yapılır; gereken işlem varsa önce size bildirilir, onayınız olmadan işlem yapılmaz.</p>
+<p>Servisimizde <a href="/#hizmetler">muayene hazırlık</a> kontrolü bu listeye göre yapılır; gereken işlem varsa önce size bildirilir, onayınız olmadan işlem yapılmaz. Ağır kusur listesi ve evde yapabileceğiniz kontrol için <a href="/blog/antalya-muayene-oncesi-kontrol/">muayene öncesi kontrol rehberimize</a> bakın.</p>
 
 <h2 id="servis-sureci">Koru Oto'da servis süreci nasıl işler?</h2>
 

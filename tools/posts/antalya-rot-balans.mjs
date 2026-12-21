@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-rot-balans',
   date: '2026-12-15',
-  modified: '2026-12-21',
+  modified: '2026-12-22',
   tag: 'Rot Balans Rehberi',
   title: "Antalya Rot Balans Rehberi: Ne Zaman Yapılır, Nasıl Anlaşılır, Fiyatı Ne Belirler?",
   metaTitle: 'Antalya Rot Balans: Belirtiler, Süre ve Fiyat',
@@ -110,7 +110,7 @@ Rot ayarı tekerleklerin <strong>açısını</strong>, balans ise lastik ve jant
 <p>Doğru sıra şöyledir:</p>
 <ol>
 <li><strong>Lastik kontrolü:</strong> Basınç, ebat ve aşınma şekline bakılır.</li>
-<li><strong>Ön takım kontrolü:</strong> Araç kaldırılır; rotil, rot başı, salıncak burcu ve amortisörde boşluk veya kaçak aranır.</li>
+<li><strong><a href="/blog/antalya-on-takim/">Ön takım kontrolü</a>:</strong> Araç kaldırılır; rotil, rot başı, salıncak burcu ve amortisörde boşluk veya kaçak aranır.</li>
 <li><strong>Gerekirse parça değişimi:</strong> Yıpranan parça ayardan önce yenilenir.</li>
 <li><strong>Balans:</strong> Tekerlek makineye bağlanır, gereken noktalara ağırlık eklenir.</li>
 <li><strong>Rot ayarı:</strong> Açılar ölçülür, üretici değerlerine getirilir.</li>

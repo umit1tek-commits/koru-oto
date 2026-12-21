@@ -7,8 +7,18 @@
   </url>
   <url>
     <loc>https://koruoto.com/blog/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://koruoto.com/blog/antalya-muayene-oncesi-kontrol/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://koruoto.com/blog/antalya-on-takim/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://koruoto.com/blog/antalya-jant-dogrultma/</loc>
@@ -22,7 +32,7 @@
   </url>
   <url>
     <loc>https://koruoto.com/blog/antalya-amortisor/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -57,17 +67,17 @@
   </url>
   <url>
     <loc>https://koruoto.com/blog/antalya-rot-balans/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://koruoto.com/blog/antalya-oto-servis/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://koruoto.com/blog/antalya-oto-tamir/</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

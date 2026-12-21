@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-oto-tamir',
   date: '2026-12-14',
-  modified: '2026-12-21',
+  modified: '2026-12-22',
   tag: 'Tamir Rehberi',
   title: 'Antalya Oto Tamir: Güvenilir Tamirci Nasıl Seçilir, Hangi Arıza Neyi Anlatır?',
   metaTitle: 'Antalya Oto Tamir ve Güvenilir Tamirci Seçimi Rehberi',
@@ -106,7 +106,7 @@ Antalya'da oto tamir için güvenilir tamirci; arızayı <strong>kontrol etmeden
 <p>Sıcak asfalt, düşük hava basıncıyla birleştiğinde lastik yanaklarında ısınma ve yorulma yapar. Sanayi bölgelerindeki ve şantiye çevrelerindeki yollarda çivi ve keskin cisimler nedeniyle patlak lastik sık görülür. Yanak kısmındaki kesik ve şişkinlikler tamir edilemez; bu durumda lastiğin değiştirilmesi gerekir. Sırt kısmındaki küçük delikler ise uygun yöntemle tamir edilebilir. Hangi hasarın onarılabildiğini <a href="/blog/antalya-lastikci/">Antalya lastikçi rehberimizde</a> anlattık.</p>
 
 <h3>Ön takım yıpranması</h3>
-<p>Kasis, çukur ve kaldırım darbeleri zamanla rotil, rot başı ve salıncak burçlarında boşluk oluşturur. İlk belirti genellikle çukurdan geçerken duyulan tok bir ses ve direksiyonda hafif boşluk hissidir. Zamanında yapılan ön takım değişimi, lastiklerin de düzensiz aşınmasını önler.</p>
+<p>Kasis, çukur ve kaldırım darbeleri zamanla rotil, rot başı ve salıncak burçlarında boşluk oluşturur. Parça parça belirtileri <a href="/blog/antalya-on-takim/">Antalya ön takım rehberimizde</a> anlattık. İlk belirti genellikle çukurdan geçerken duyulan tok bir ses ve direksiyonda hafif boşluk hissidir. Zamanında yapılan ön takım değişimi, lastiklerin de düzensiz aşınmasını önler.</p>
 
 <h2 id="uzun-yol">Uzun yol ve tatil öncesi kontrol listesi</h2>
 
@@ -137,7 +137,7 @@ Antalya'da oto tamir için güvenilir tamirci; arızayı <strong>kontrol etmeden
 <p><a href="/#yag">Motor yağı ve filtre değişimi</a> ile <a href="/#klima">klima gaz dolumu, polen filtresi değişimi ve ozon dezenfeksiyonu</a> yapılır. Antalya'nın sıcak iklimi düşünüldüğünde klima bakımını yaz başlamadan önce yaptırmanızı öneririz.</p>
 
 <h3>Muayene hazırlık</h3>
-<p>Hususi otomobillerde ilk muayene tescilden 3 yıl sonra, ardından 2 yılda bir yapılır. Muayene öncesi fren, ön takım, lamba ve lastik kontrolü yaparak aracınızın muayeneden ilk seferde geçmesine yardımcı oluyoruz.</p>
+<p>Hususi otomobillerde ilk muayene tescilden 3 yıl sonra, ardından 2 yılda bir yapılır. <a href="/blog/antalya-muayene-oncesi-kontrol/">Muayene öncesi kontrol</a> ile fren, ön takım, lamba ve lastiğe bakarak aracınızın muayeneden ilk seferde geçmesine yardımcı oluyoruz.</p>
 
 <h2 id="adres">Kepez sanayide oto tamir: Koru Oto nerede?</h2>
 

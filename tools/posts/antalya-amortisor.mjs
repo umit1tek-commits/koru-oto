@@ -1,6 +1,7 @@
 export default {
   slug: 'antalya-amortisor',
   date: '2026-12-17',
+  modified: '2026-12-22',
   tag: 'Amortisör Rehberi',
   title: 'Antalya Amortisör Değişimi: Patlak Amortisör Nasıl Anlaşılır?',
   metaTitle: 'Antalya Amortisör Değişimi: Ne Zaman Gerekir?',
@@ -60,7 +61,7 @@ Araç kasisten sonra <strong>birden fazla sallanıyorsa</strong>, frende burnu f
 <tr><td>Farların yukarı aşağı oynaması</td><td>Gece, düz yolda</td><td>Yay, aşırı yük</td></tr>
 </tbody></table></div>
 
-<p>Tek bir belirti kesin kanıt değildir. Özellikle bozuk yoldaki "tak tak" sesi çoğu zaman amortisörden değil, ön takımdaki bir boşluktan gelir. Ses şikâyetiyle doğrudan amortisör değiştirmek, masraf yapıp aynı sesi duymaya devam etmek anlamına gelebilir.</p>
+<p>Tek bir belirti kesin kanıt değildir. Özellikle bozuk yoldaki "tak tak" sesi çoğu zaman amortisörden değil, <a href="/blog/antalya-on-takim/">ön takımdaki</a> bir boşluktan gelir. Ses şikâyetiyle doğrudan amortisör değiştirmek, masraf yapıp aynı sesi duymaya devam etmek anlamına gelebilir.</p>
 
 <h3>Evde yapabileceğiniz basit kontrol</h3>
 <ol>
