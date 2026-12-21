@@ -1,6 +1,7 @@
 export default {
   slug: 'antalya-lastikci',
   date: '2026-12-15',
+  modified: '2026-12-21',
   tag: 'Lastik Rehberi',
   title: "Antalya Lastikçi Rehberi: Kepez'de Lastik Değişimi, Tamiri ve Doğru Lastik Seçimi",
   metaTitle: "Antalya Lastikçi Rehberi: Kepez'de Lastik Seçimi",
@@ -93,7 +94,7 @@ export default {
 <p>Şehir içinde kullanılan, ara sıra yüksek kesimlere çıkan araçlar için bir orta yoldur. Tek takımla yılı geçirirsiniz. Karşılığında, çok sıcak havada yaz lastiği, yoğun karda ise kış lastiği kadar iyi sonuç vermez.</p>
 
 <h3>Kış lastiği</h3>
-<p>Kışın düzenli olarak Korkuteli, Elmalı, Isparta ya da Konya yönüne gidiyorsanız kış lastiği doğru tercihtir. Soğukta yumuşak kalan hamuru sayesinde karda ve buzda daha iyi tutunur. Yaz sıcağında ise hızlı aşınır, bu yüzden mevsimi bitince çıkarılmalıdır.</p>
+<p>Kışın düzenli olarak Korkuteli, Elmalı, Isparta ya da Konya yönüne gidiyorsanız kış lastiği doğru tercihtir. Soğukta yumuşak kalan hamuru sayesinde karda ve buzda daha iyi tutunur. Yaz sıcağında ise hızlı aşınır, bu yüzden mevsimi bitince çıkarılmalıdır. Zorunluluk, tarih ve zincir kuralları için <a href="/blog/antalya-kis-lastigi/">Antalya kış lastiği rehberine</a> bakın.</p>
 
 <h3>Ebat, yük ve hız endeksi</h3>
 <p>Lastiğin yanağında <strong>205/55 R16 91V</strong> gibi bir ifade görürsünüz. 205 milimetre olarak genişliği, 55 yanak yüksekliğinin genişliğe oranını, 16 jant çapını, 91 yük endeksini, V ise hız endeksini gösterir. Yeni lastik alırken bu değerlerin aracınızın ruhsatına ve kullanım kılavuzuna uyması gerekir. Daha düşük yük ya da hız endeksi seçmek tasarruf değil, risktir.</p>
@@ -132,7 +133,7 @@ export default {
 <li>Yaz, kış ve dört mevsim <a href="/#hizmetler">lastik satışı ve montajı</a></li>
 <li>Patlak ve hava kaçağı onarımı</li>
 <li>Balans ve rot ayarı</li>
-<li>Jant doğrultma</li>
+<li><a href="/blog/antalya-jant-dogrultma/">Jant doğrultma</a></li>
 <li>Ön takım kontrolü ve parça değişimi</li>
 </ul>
 <p>Bunun pratik bir faydası var: Lastikteki düzensiz aşınma bazen lastikten değil, yıpranmış bir rotilden ya da amortisörden kaynaklanır. Sebep aynı yerde bulunup giderilince yeni lastik boşuna eskimez. Mekanik tarafı merak ediyorsanız <a href="/blog/antalya-oto-tamir/">Antalya oto tamir rehberimizi</a> okuyabilirsiniz.</p>

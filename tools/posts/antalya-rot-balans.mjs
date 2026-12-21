@@ -1,14 +1,14 @@
 export default {
   slug: 'antalya-rot-balans',
   date: '2026-12-15',
-  modified: '2026-12-17',
+  modified: '2026-12-21',
   tag: 'Rot Balans Rehberi',
   title: "Antalya Rot Balans Rehberi: Ne Zaman Yapılır, Nasıl Anlaşılır, Fiyatı Ne Belirler?",
   metaTitle: 'Antalya Rot Balans: Belirtiler, Süre ve Fiyat',
   metaDesc: "Antalya'da rot balans ne zaman yapılır? Direksiyon titremesi, sağa sola çekme ve düzensiz lastik aşınması ne anlatır? Kepez'de rot ayarı ve balans rehberi.",
   lead: "Direksiyon titriyor, araç bir yana çekiyor ya da lastik tek taraflı aşınıyorsa sebep çoğu zaman rot veya balanstır. İkisinin farkını, kontrol aralığını ve ayardan önce bakılması gerekenleri Kepez'deki servisimizden anlatıyoruz.",
   image: { src: '/assets/img/parca.jpg', w: 1254, h: 1254, alt: 'Rot başı, salıncak ve ön takım parçaları: Koru Oto Kepez rot balans ve ön düzen' },
-  keywords: ['antalya rot balans', 'kepez rot balans', 'antalya rot ayarı', 'antalya rot balans fiyatları', 'antalya jant düzeltme', 'antalya jant doğrultma'],
+  keywords: ['antalya rot balans', 'kepez rot balans', 'antalya rot ayarı', 'antalya rot balans fiyatları'],
   faq: [
     [`Rot balans kaç km'de bir yapılır?`, `Lastik üreticisi Continental, rot balans ayarının yılda bir kez veya her 15.000–20.000 km'de bir, yalnızca balansın ise yılda en az bir kez veya her 10.000–15.000 km'de bir kontrol ettirilmesini öneriyor. Çukurlu yollarda sık kullanılan araçlarda, sert bir darbeden veya ön takım değişiminden sonra bu aralığı beklemeden kontrol yaptırmak gerekir.`],
     [`Rot ile balans aynı şey mi?`, `Hayır. Rot ayarı, tekerleklerin yola ve birbirine göre açılarını düzeltir; bozulduğunda araç çeker ve lastik düzensiz aşınır. Balans, lastik ile jantın ağırlık dağılımını dengeler; bozulduğunda belirli hızlarda titreme olur.`],
@@ -129,7 +129,7 @@ Rot ayarı tekerleklerin <strong>açısını</strong>, balans ise lastik ve jant
 <li><strong>Ağır eğilmelerde ve parça kopmasında</strong> tamir edilen jant, yüksek hızdaki yüke dayanmayabilir; TRT Haber'in görüştüğü uzman bu durumda jant değişimini öneriyor. Malzeme zayıflamış olabilir; doğrultma kararı jant görüldükten sonra verilmelidir.</li>
 <li><strong>Yalnızca çizik varsa</strong> sorun görseldir, sürüşü etkilemez.</li>
 </ul>
-<p>Doğrultulan jantta balans mutlaka yeniden yapılmalıdır. Jantla birlikte lastiğin yanağı da darbe almış olabileceği için lastiği de kontrol ettirin. Hangi lastik hasarının onarılabildiğini <a href="/blog/antalya-lastikci/">Antalya lastikçi rehberimizde</a> anlattık.</p>
+<p>Hangi hasarın kurtarılabildiğini <a href="/blog/antalya-jant-dogrultma/">Antalya jant doğrultma rehberimizde</a> ayrıntılı anlattık. Doğrultulan jantta balans mutlaka yeniden yapılmalıdır. Jantla birlikte lastiğin yanağı da darbe almış olabileceği için lastiği de kontrol ettirin. Hangi lastik hasarının onarılabildiğini <a href="/blog/antalya-lastikci/">Antalya lastikçi rehberimizde</a> anlattık.</p>
 
 <h2 id="fiyat">Antalya rot balans fiyatlarını ne belirler?</h2>
 
