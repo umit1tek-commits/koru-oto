@@ -1,0 +1,67 @@
+/* =========================================================
+   KORU OTO · Alt sayfalar (hizmetler, klima, iletişim…)
+   style.css üzerine yüklenir; bölümler ana sayfa bileşenleridir.
+   ========================================================= */
+.nav a[aria-current="page"]:not(.btn) { color: #fff; }
+.nav a[aria-current="page"]:not(.btn)::after { right: 0; }
+.sm__item[aria-current="page"] { color: var(--red); }
+
+/* Üst başlık bandı */
+.phero { background: radial-gradient(900px 420px at 88% -10%, rgba(227, 6, 19, .38), transparent 60%), var(--ink); padding: calc(var(--header-h) + clamp(44px, 6vw, 80px)) 0 clamp(44px, 6vw, 76px); border-bottom: 1px solid var(--line); }
+.phero--ice { background: radial-gradient(900px 420px at 88% -10%, rgba(63, 169, 255, .34), transparent 60%), #07111d; }
+.phero .title { font-size: clamp(2.5rem, 6vw, 4.8rem); max-width: 20ch; }
+.phero__lead { color: var(--muted); max-width: 62ch; margin-top: 20px; font-size: 1.08rem; }
+.phero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+.crumbs { font-size: .84rem; color: var(--muted); margin-bottom: 22px; display: flex; flex-wrap: wrap; gap: 8px; }
+.crumbs a { color: #fff; padding: 4px 0; }
+.crumbs a:hover { text-decoration: underline; }
+
+/* Alt sayfada bölümler ana sayfadakinden biraz daha sık */
+.page-alt .section { padding: clamp(60px, 8vw, 104px) 0; }
+.page-alt .section__head { margin-bottom: 40px; }
+.page-alt .section__head .title { font-size: clamp(2.1rem, 4.4vw, 3.5rem); }
+.page-alt .section + .section--devam { padding-top: 0; }
+
+/* Bağlantılı hizmet kartı */
+a.service { display: flex; flex-direction: column; color: inherit; }
+a.service p { flex: 1; }
+.service__more { margin-top: 18px; font-weight: 700; font-size: .9rem; color: var(--red); transition: color .35s; }
+a.service:hover .service__more { color: #fff; }
+
+/* Kırmızı adımlar (koyu zemin) */
+.steps--red { grid-template-columns: repeat(4, 1fr); margin: 0; }
+.steps--red li { flex-direction: column; border-color: var(--line); background: var(--ink-3); }
+.steps--red li:hover { background: var(--ink-3); border-color: rgba(227, 6, 19, .55); }
+.steps--red li > span { background: linear-gradient(135deg, var(--red), var(--red-dark)); }
+
+/* Uyarı lambaları */
+.lamps { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.lamp { background: #fff; border-radius: var(--radius); padding: 28px 28px 30px; border: 1px solid rgba(0, 0, 0, .06); border-top: 5px solid var(--red); }
+.lamp--sari { border-top-color: var(--gold); }
+.lamp h3 { font-family: var(--font-head); font-weight: 800; font-size: 1.7rem; line-height: 1.05; text-transform: uppercase; }
+.lamp > p { color: var(--paper-muted); margin-top: 10px; }
+.lamp .ticks { margin-bottom: 0; }
+.lamp--sari .ticks li::before { background-color: #9a6a00; }
+
+.feature__body .btn { margin-top: 24px; }
+.feature__body p:not(.kicker) { color: var(--paper-muted); margin-top: 14px; }
+.section__cta { margin-top: 34px; display: flex; flex-wrap: wrap; gap: 12px; }
+.section--dark .btn--outline, .section--ice .btn--outline { color: #fff; }
+.section--dark .btn--outline:hover, .section--ice .btn--outline:hover { background: #fff; color: var(--paper-ink); border-color: #fff; }
+
+@media (max-width: 1100px) { .steps--red { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) {
+  .steps--red, .lamps { grid-template-columns: 1fr; }
+  .steps--red li { flex-direction: row; }
+  .phero__actions .btn { flex: 1 1 100%; }
+  .page-alt .service { padding: 24px 22px; }
+}
+
+.cta-band h3 { color: #fff; }
+.crumbs { align-items: center; }
+/* Uzun çeviriler (DE/RU) dar ekranda taşmasın */
+.page-alt .split > *, .page-alt .duo > * { min-width: 0; }
+@media (max-width: 640px) {
+  .page-alt main .btn { white-space: normal; text-align: center; max-width: 100%; }
+  .page-alt main .title { overflow-wrap: break-word; }
+}

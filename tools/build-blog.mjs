@@ -3,6 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { sayfalariUret, sayfaYollari } from './build-sayfalar.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const SITE = 'https://koruoto.com';
@@ -81,11 +82,11 @@ function header(current) {
       </a>
       <nav class="nav" aria-label="Ana menü">
         <a href="/">Ana Sayfa</a>
-        <a href="/#hizmetler">Hizmetler</a>
-        <a href="/#klima">Klima</a>
+        <a href="/hizmetler/">Hizmetler</a>
+        <a href="/klima/">Klima</a>
         <a href="/blog/"${cur('blog')}>Blog</a>
-        <a href="/#hakkimizda">Hakkımızda</a>
-        <a href="/#iletisim">İletişim</a>
+        <a href="/hakkimizda/">Hakkımızda</a>
+        <a href="/iletisim/">İletişim</a>
         <a href="tel:+905383586636" class="btn btn--red nav__cta">${I.tel}0538 358 66 36</a>
       </nav>
       <div class="bnav-mobile">
@@ -123,12 +124,13 @@ function footer() {
         </div>
         <nav class="footer__col" aria-label="Alt menü">
           <p class="footer__title">Sayfalar</p>
-          <a href="/#hizmetler">Hizmetler</a>
-          <a href="/#klima">Klima Bakımı</a>
-          <a href="/#belirtiler">Arıza Belirtileri</a>
+          <a href="/hizmetler/">Hizmetler</a>
+          <a href="/klima/">Klima Bakımı</a>
+          <a href="/ariza-belirtileri/">Arıza Belirtileri</a>
+          <a href="/kampanyalar/">Kampanyalar</a>
           <a href="/blog/">Blog</a>
-          <a href="/#hakkimizda">Hakkımızda</a>
-          <a href="/#iletisim">İletişim</a>
+          <a href="/hakkimizda/">Hakkımızda</a>
+          <a href="/iletisim/">İletişim</a>
         </nav>
         <div class="footer__col footer__contact">
           <p class="footer__title">İletişim</p>
@@ -356,9 +358,12 @@ for (const p of posts) {
   console.log(`${p.slug}: gövde ${words(p.body)} kelime + SSS ${faqWords} = ${words(p.body) + faqWords}`);
 }
 
+sayfalariUret(ROOT);
+
 const today = new Date().toISOString().slice(0, 10);
 const urls = [
   [SITE + '/', today, '1.0'],
+  ...sayfaYollari.map((y) => [SITE + y, today, '0.9']),
   [SITE + '/blog/', posts[0]?.date || today, '0.7'],
   ...posts.map((p) => [`${SITE}/blog/${p.slug}/`, p.modified || p.date, '0.8']),
 ];
