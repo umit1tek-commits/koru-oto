@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-lastikci',
   date: '2026-12-15',
-  modified: '2026-12-21',
+  modified: '2026-12-23',
   tag: 'Lastik Rehberi',
   title: "Antalya Lastikçi Rehberi: Kepez'de Lastik Değişimi, Tamiri ve Doğru Lastik Seçimi",
   metaTitle: "Antalya Lastikçi Rehberi: Kepez'de Lastik Seçimi",
@@ -45,7 +45,7 @@ export default {
 
 <h3>Yaş: DOT kodu nasıl okunur?</h3>
 <p>Lastiğin yanağında DOT ile başlayan bir kod vardır. Kodun son dört hanesi üretim haftasını ve yılını gösterir. Örneğin <strong>1224</strong>, lastiğin 2024 yılının 12. haftasında üretildiğini anlatır. Dört haneyi göremiyorsanız lastiğin diğer yanağına bakın; kodun tamamı bazen yalnızca bir tarafta yazar.</p>
-<p>Continental, üretim tarihinden 10 yıl sonra diş derinliği yeterli olsa bile lastiğin değiştirilmesini öneriyor. 5 yaşını dolduran lastiklerin ise yılda en az bir kez uzman kontrolünden geçmesini tavsiye ediyor. Aracınızın kullanım kılavuzunda daha kısa bir süre yazıyorsa onu esas alın. Az kullanılan araçlarda bu kontrol daha da önemlidir: Lastik yeni gibi görünür, ama kauçuk yıllar içinde sertleşir.</p>
+<p>Continental, üretim tarihinden 10 yıl sonra diş derinliği yeterli olsa bile lastiğin değiştirilmesini öneriyor. 5 yaşını dolduran lastiklerin ise yılda en az bir kez uzman kontrolünden geçmesini tavsiye ediyor. Aracınızın kullanım kılavuzunda daha kısa bir süre yazıyorsa onu esas alın. Az kullanılan araçlarda bu kontrol daha da önemlidir: Lastik yeni gibi görünür, ama kauçuk yıllar içinde sertleşir. Kod örnekleri, yük ve hız tabloları için <a href="/blog/lastik-omru-uretim-tarihi-ebat/">lastik ömrü ve ebat okuma rehberimize</a> bakın.</p>
 
 <h3>Hasar: gözle fark edilen işaretler</h3>
 <ul>
@@ -91,7 +91,7 @@ export default {
 <p>Sıcak asfaltta ve sıcak havadaki ıslak zeminde dengeli tutuş sağlar. Yıl boyunca yalnızca sahil şeridinde ve şehir içinde kullanılan bir araç için mantıklı bir seçenektir.</p>
 
 <h3>Dört mevsim lastik</h3>
-<p>Şehir içinde kullanılan, ara sıra yüksek kesimlere çıkan araçlar için bir orta yoldur. Tek takımla yılı geçirirsiniz. Karşılığında, çok sıcak havada yaz lastiği, yoğun karda ise kış lastiği kadar iyi sonuç vermez.</p>
+<p>Şehir içinde kullanılan, ara sıra yüksek kesimlere çıkan araçlar için bir orta yoldur. Tek takımla yılı geçirirsiniz. Karşılığında, çok sıcak havada yaz lastiği, yoğun karda ise kış lastiği kadar iyi sonuç vermez. Karşılaştırmanın tamamı: <a href="/blog/antalya-dort-mevsim-yaz-lastigi/">Antalya'da dört mevsim mi, yaz lastiği mi?</a></p>
 
 <h3>Kış lastiği</h3>
 <p>Kışın düzenli olarak Korkuteli, Elmalı, Isparta ya da Konya yönüne gidiyorsanız kış lastiği doğru tercihtir. Soğukta yumuşak kalan hamuru sayesinde karda ve buzda daha iyi tutunur. Yaz sıcağında ise hızlı aşınır, bu yüzden mevsimi bitince çıkarılmalıdır. Zorunluluk, tarih ve zincir kuralları için <a href="/blog/antalya-kis-lastigi/">Antalya kış lastiği rehberine</a> bakın.</p>

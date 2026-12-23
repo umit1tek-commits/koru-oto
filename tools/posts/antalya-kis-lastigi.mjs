@@ -1,6 +1,7 @@
 export default {
   slug: 'antalya-kis-lastigi',
   date: '2026-12-21',
+  modified: '2026-12-23',
   tag: 'Kış Lastiği Rehberi',
   title: "Antalya'da Kış Lastiği Zorunlu mu? 2026–2027 Kuralları ve Lastik Seçimi",
   metaTitle: "Antalya'da Kış Lastiği Zorunlu mu? 2026–2027",
@@ -77,7 +78,7 @@ Antalya'da hususi otomobil için <strong>takvime bağlı bir kış lastiği zoru
 <li><strong>Yaz lastiği:</strong> Sıcak asfaltta dengeli çalışır. Soğukta sertleşir ve tutunması azalır.</li>
 <li><strong>Dört mevsim lastik:</strong> İkisinin arasındadır. Yılda iki kez lastik değiştirme derdini kaldırır, ancak uç koşullarda ikisi kadar iyi değildir.</li>
 </ul>
-<p>Continental, dört mevsim lastiği ılıman iklimde iyi bir çözüm olarak tanımlıyor; zorlu kışlarda veya çok sıcak yazlarda ise mevsimlik lastik öneriyor. Antalya'nın yazı ikinci gruba girer. Aracınız yaz boyunca uzun yolda ve yüklü kullanılıyorsa bunu hesaba katın.</p>
+<p>Continental, dört mevsim lastiği ılıman iklimde iyi bir çözüm olarak tanımlıyor; zorlu kışlarda veya çok sıcak yazlarda ise mevsimlik lastik öneriyor. Antalya'nın yazı ikinci gruba girer. Aracınız yaz boyunca uzun yolda ve yüklü kullanılıyorsa bunu hesaba katın. İki tipi kullanım şekline göre <a href="/blog/antalya-dort-mevsim-yaz-lastigi/">dört mevsim mi, yaz lastiği mi</a> yazımızda karşılaştırdık.</p>
 
 <h2 id="isaretler">Yanaktaki işaretler: M+S ve kar tanesi</h2>
 
@@ -92,7 +93,7 @@ Antalya'da hususi otomobil için <strong>takvime bağlı bir kış lastiği zoru
 <ol>
 <li><strong>Ebat:</strong> Ruhsat ve kullanım kılavuzundaki ölçüye uymalıdır.</li>
 <li><strong>Yük ve hız endeksi:</strong> Aracın gerektirdiği yük değerinin altına inmeyin. Kılavuzunuzdaki kış lastiği notunu okuyun.</li>
-<li><strong>Üretim tarihi:</strong> Yanaktaki DOT kodunun son dört hanesi hafta ve yılı gösterir.</li>
+<li><strong>Üretim tarihi:</strong> Yanaktaki DOT kodunun son dört hanesi hafta ve yılı gösterir. Örnekleri <a href="/blog/lastik-omru-uretim-tarihi-ebat/">lastik ömrü rehberimizde</a> bulabilirsiniz.</li>
 <li><strong>Dört adet alım:</strong> Ön ve arkada aynı tip lastik kullanın.</li>
 <li><strong>İşaret:</strong> M+S ile birlikte kar tanesi</li>
 </ol>
