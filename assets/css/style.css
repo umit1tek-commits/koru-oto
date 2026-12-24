@@ -823,6 +823,11 @@ main { overflow-x: clip; }
 
 .footer__bottom { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 24px; font-size: .85rem; color: var(--muted); }
 .footer__tag { font-family: var(--font-head); font-weight: 800; letter-spacing: .3em; text-transform: uppercase; color: var(--red); }
+/* Yapımcı imzası (Koddex) */
+.footer__credit { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; color: var(--muted); transition: color .2s; }
+.footer__credit:hover, .footer__credit:focus-visible { color: #fff; }
+.koddex { font-family: "Inter", system-ui, sans-serif; font-weight: 800; font-size: 1.3rem; line-height: 1; letter-spacing: -.055em; color: #fff; white-space: nowrap; }
+.koddex i { display: inline-block; width: .5em; height: .16em; margin-left: .08em; border-radius: .04em; background: #ffc107; }
 .footer__up { width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: rgba(255, 255, 255, .06); border: 1px solid var(--line); transition: background .25s, transform .25s; }
 .footer__up svg { width: 20px; height: 20px; }
 .footer__up:hover { background: var(--red); transform: translateY(-3px); }

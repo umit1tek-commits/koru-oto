@@ -205,6 +205,7 @@ window.KORU_I18N = {
     'Sayfalar': ['Pages', 'Seiten', 'Страницы'],
     'Yukarı çık': ['Back to top', 'Nach oben', 'Наверх'],
     'Güvenle her yolda': ['Safe on every road', 'Sicher auf jeder Straße', 'Безопасно на любой дороге'],
+    'Web Tasarım': ['Web design', 'Webdesign', 'Веб-дизайн'],
     'Ara': ['Call', 'Anrufen', 'Звонок'],
 
     // Accessibility labels & alt texts
