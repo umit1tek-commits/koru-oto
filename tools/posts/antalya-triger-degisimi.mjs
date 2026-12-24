@@ -1,6 +1,7 @@
 export default {
   slug: 'antalya-triger-degisimi',
   date: '2026-12-16',
+  modified: '2026-12-24',
   tag: 'Triger Rehberi',
   title: "Antalya Triger Değişimi Rehberi: Ne Zaman Değişir, Koparsa Ne Olur?",
   metaTitle: "Antalya Triger Değişimi: Kaç Km'de Yapılır?",
@@ -119,10 +120,10 @@ Triger kayışı genel olarak <strong>60.000–120.000 km veya 4–6 yıl</stron
 <p>Süre motora göre değişir. Kayışa kolay ulaşılan motorlarda iş daha kısa sürer; motor kulağının, kayışların ve kapakların sökülmesi gereken modellerde uzar. Aracınızı bırakmadan önce teslim saatini sorun ve parçanın hazır olduğundan emin olun.</p>
 
 <h3>Değişimden sonra neye dikkat etmelisiniz?</h3>
-<p>Motoru ilk çalıştırdığınızda uğultu veya ıslık sesi olmamalıdır. İlk günlerde antifriz seviyesini takip edin; devirdaim değiştiyse sistemde kalan hava nedeniyle seviye bir miktar düşebilir. Hararet göstergesi normalin üzerine çıkarsa aracı durdurup servise haber verin. Değişen eski parçaları görmek istediğinizi de baştan söyleyin.</p>
+<p>Motoru ilk çalıştırdığınızda uğultu veya ıslık sesi olmamalıdır. İlk günlerde antifriz seviyesini takip edin; devirdaim değiştiyse sistemde kalan hava nedeniyle seviye bir miktar düşebilir. Hararet göstergesi normalin üzerine çıkarsa aracı durdurup servise haber verin; <a href="/blog/araba-neden-hararet-yapar/">hararette yapılacakları</a> ayrı bir yazıda topladık. Değişen eski parçaları görmek istediğinizi de baştan söyleyin.</p>
 
 <h3>Uzun yoldan önce triger</h3>
-<p>Değişim sınırına birkaç bin kilometre kaldıysa ve önünüzde uzun bir yolculuk varsa işlemi yoldan önce yaptırın. Yolda kopan bir kayış; çekici, konaklama ve yabancı bir şehirde onarım demektir. Servise yola çıkacağınız gün değil, en az birkaç gün önce gelmek parçanın bulunması ve kısa bir deneme sürüşü için zaman bırakır.</p>
+<p>Değişim sınırına birkaç bin kilometre kaldıysa ve önünüzde uzun bir yolculuk varsa işlemi yoldan önce yaptırın. Yolda kopan bir kayış; çekici, konaklama ve yabancı bir şehirde onarım demektir. Servise yola çıkacağınız gün değil, en az birkaç gün önce gelmek parçanın bulunması ve kısa bir deneme sürüşü için zaman bırakır. Diğer kontroller için <a href="/blog/uzun-yol-oncesi-arac-kontrolu/">uzun yol öncesi kontrol listemize</a> bakın.</p>
 
 <h2 id="fiyat">Triger değişimi fiyatını ne belirler?</h2>
 

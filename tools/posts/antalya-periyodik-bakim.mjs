@@ -1,6 +1,7 @@
 export default {
   slug: 'antalya-periyodik-bakim',
   date: '2026-12-23',
+  modified: '2026-12-24',
   tag: 'Periyodik Bakım',
   title: "Antalya'da Periyodik Bakım: Kaç Ayda Bir Yapılır, Hangi Km'de Ne Değişir?",
   metaTitle: "Antalya Periyodik Bakım: Ne Zaman, Ne Değişir?",
@@ -47,7 +48,7 @@ Periyodik bakım çoğu araçta <strong>yılda bir veya 10.000–15.000 km'de bi
 <p>Kılavuzların çoğunda "ağır kullanım koşulları" için ayrı bir tablo bulunur. Sık dur-kalk trafik, kısa mesafeler, tozlu yol, sürekli yük taşıma ve taksi gibi ticari kullanım bu gruba girer. Antalya'da yaz trafiğinde klima açık bekleyen veya şantiye yolunda çalışan bir araç çoğu zaman bu tabloya uyar. Böyle bir araçta üst sınırı değil, alt sınırı esas alın.</p>
 
 <h3>Periyodik bakım kaç km geçebilir?</h3>
-<p>Üreticiler çoğunlukla geçilebilecek bir pay belirtmez, bu yüzden güvenli cevap "geçmemeli"dir. Randevu nedeniyle birkaç gün kayması ile binlerce kilometre gecikmesi aynı şey değildir. Uzun yola çıkacaksanız ve bakım yolda dolacaksa, yola çıkmadan önce yaptırın.</p>
+<p>Üreticiler çoğunlukla geçilebilecek bir pay belirtmez, bu yüzden güvenli cevap "geçmemeli"dir. Randevu nedeniyle birkaç gün kayması ile binlerce kilometre gecikmesi aynı şey değildir. Uzun yola çıkacaksanız ve bakım yolda dolacaksa, yola çıkmadan önce yaptırın. Tam liste: <a href="/blog/uzun-yol-oncesi-arac-kontrolu/">uzun yol öncesi araç kontrolü</a>.</p>
 
 <h2 id="km-tablosu">Hangi kilometrede ne değişir? Bakım tablosu</h2>
 
@@ -116,7 +117,7 @@ Periyodik bakım çoğu araçta <strong>yılda bir veya 10.000–15.000 km'de bi
 <h3>Antifriz ne zaman değişir?</h3>
 <p>Süre tipine göre değişir. Klasik inorganik tipler yaklaşık 2 yıl, organik tipler 4–5 yıl veya daha uzun kullanılabilir. Kia Türkiye, pratik bir referans olarak 50.000 km sınırını veriyor. Farklı tipleri yalnızca rengine bakarak karıştırmayın; kılavuzda yazan standardı kullanın.</p>
 
-<div class="note"><strong>Dikkat:</strong> Motor sıcakken radyatör veya genleşme kabı kapağını açmayın. Basınçlı sıcak su ciddi yanığa yol açar. Seviye sık sık düşüyorsa üstüne su eklemekle yetinmeyin, kaçağı buldurun.</div>
+<div class="note"><strong>Dikkat:</strong> Motor sıcakken radyatör veya genleşme kabı kapağını açmayın. Basınçlı sıcak su ciddi yanığa yol açar. Seviye sık sık düşüyorsa üstüne su eklemekle yetinmeyin, kaçağı buldurun. Bkz. <a href="/blog/araba-neden-hararet-yapar/">araba neden hararet yapar</a>.</div>
 
 <h2 id="kislik-bakim">Araç kışlık bakımında neler yapılır?</h2>
 

@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-oto-tamir',
   date: '2026-12-14',
-  modified: '2026-12-22',
+  modified: '2026-12-24',
   tag: 'Tamir Rehberi',
   title: 'Antalya Oto Tamir: Güvenilir Tamirci Nasıl Seçilir, Hangi Arıza Neyi Anlatır?',
   metaTitle: 'Antalya Oto Tamir ve Güvenilir Tamirci Seçimi Rehberi',
@@ -100,7 +100,7 @@ Antalya'da oto tamir için güvenilir tamirci; arızayı <strong>kontrol etmeden
 <p>Her şehrin yol ve iklim şartları, araçlarda kendine özgü bir arıza profili oluşturur. Antalya'da servisimize gelen araçlarda en sık gördüğümüz sorunlar şunlardır:</p>
 
 <h3>Sıcak havaya bağlı sorunlar</h3>
-<p>Yaz aylarında uzun süre trafikte bekleyen araçlarda motor soğutma sistemi zorlanır. Eksik antifriz, çalışmayan radyatör fanı ya da yorulmuş hortumlar hararete yol açabilir. Hararet göstergesi yükseldiğinde aracı güvenli bir yerde durdurup motorun soğumasını bekleyin; sıcak motorda radyatör kapağını kesinlikle açmayın. Aynı dönemde klima sisteminin de yoğun çalışması, gaz eksikliği ve kompresör yüküyle ilgili şikâyetleri artırır.</p>
+<p>Yaz aylarında uzun süre trafikte bekleyen araçlarda motor soğutma sistemi zorlanır. Eksik antifriz, çalışmayan radyatör fanı ya da yorulmuş hortumlar hararete yol açabilir. Hararet göstergesi yükseldiğinde aracı güvenli bir yerde durdurup motorun soğumasını bekleyin; sıcak motorda radyatör kapağını kesinlikle açmayın. Nedenler ve adım adım yapılacaklar: <a href="/blog/araba-neden-hararet-yapar/">araba neden hararet yapar</a>. Aynı dönemde klima sisteminin de yoğun çalışması, gaz eksikliği ve kompresör yüküyle ilgili şikâyetleri artırır.</p>
 
 <h3>Lastik ve jant hasarları</h3>
 <p>Sıcak asfalt, düşük hava basıncıyla birleştiğinde lastik yanaklarında ısınma ve yorulma yapar. Sanayi bölgelerindeki ve şantiye çevrelerindeki yollarda çivi ve keskin cisimler nedeniyle patlak lastik sık görülür. Yanak kısmındaki kesik ve şişkinlikler tamir edilemez; bu durumda lastiğin değiştirilmesi gerekir. Sırt kısmındaki küçük delikler ise uygun yöntemle tamir edilebilir. Hangi hasarın onarılabildiğini <a href="/blog/antalya-lastikci/">Antalya lastikçi rehberimizde</a> anlattık.</p>
@@ -120,7 +120,7 @@ Antalya'da oto tamir için güvenilir tamirci; arızayı <strong>kontrol etmeden
 <li>Klima performansı ve polen filtresi</li>
 <li>Ön düzen: direksiyon düz giderken ortada duruyor mu?</li>
 </ul>
-<p>Bu kontrol kısa sürer ve yolda kalma riskini önemli ölçüde azaltır.</p>
+<p>Bu kontrol kısa sürer ve yolda kalma riskini önemli ölçüde azaltır. Gün gün takvim, yük ve zorunlu gereçler için <a href="/blog/uzun-yol-oncesi-arac-kontrolu/">uzun yol öncesi araç kontrolü rehberimize</a> bakın.</p>
 
 <h2 id="tamir-islemleri">Koru Oto'da yapılan tamir ve bakım işlemleri</h2>
 
