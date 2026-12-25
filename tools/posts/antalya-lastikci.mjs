@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-lastikci',
   date: '2026-12-15',
-  modified: '2026-12-23',
+  modified: '2026-12-25',
   tag: 'Lastik Rehberi',
   title: "Antalya Lastikçi Rehberi: Kepez'de Lastik Değişimi, Tamiri ve Doğru Lastik Seçimi",
   metaTitle: "Antalya Lastikçi Rehberi: Kepez'de Lastik Seçimi",
@@ -119,7 +119,7 @@ export default {
 <h2 id="lastik-omru">Lastik ömrünü uzatan 5 alışkanlık</h2>
 
 <ul>
-<li><strong>Hava basıncını düzenli kontrol edin.</strong> Ölçümü lastikler soğukken yapın. Doğru değer çoğu araçta sürücü kapısının iç kenarında veya yakıt kapağında yazar.</li>
+<li><strong>Hava basıncını düzenli kontrol edin.</strong> Ölçümü lastikler soğukken yapın. Doğru değer çoğu araçta sürücü kapısının iç kenarında veya yakıt kapağında yazar. Ayrıntı: <a href="/blog/lastik-basinci-kac-bar-olmali/">lastik basıncı kaç bar olmalı?</a></li>
 <li><strong>Stepneyi unutmayın.</strong> İhtiyaç duyduğunuzda havasız bir stepne işe yaramaz.</li>
 <li><strong>Rot ve balansı ihmal etmeyin.</strong> Ayrıntılar için <a href="/blog/antalya-rot-balans/">Antalya rot balans rehberimize</a> bakabilirsiniz.</li>
 <li><strong>Kaldırıma sürtmeyin.</strong> Yanak hasarlarının önemli bir bölümü park ederken oluşur.</li>

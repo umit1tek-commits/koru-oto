@@ -1,6 +1,7 @@
 export default {
   slug: 'antalya-muayene-oncesi-kontrol',
   date: '2026-12-22',
+  modified: '2026-12-25',
   tag: 'Muayene Rehberi',
   title: 'Araç Muayene Öncesi Kontrol: Antalya İçin Hazırlık Rehberi',
   metaTitle: 'Araç Muayene Öncesi Kontrol Listesi: Antalya',
@@ -95,7 +96,7 @@ Muayeneden önce en çok <strong>frenleri, lambaları, lastikleri ve ön takım�
 <li><strong>Korna:</strong> Tek basışta net ses vermelidir.</li>
 <li><strong>Kemerler:</strong> Hepsini takın, hızlıca çekip kilitlendiğini görün.</li>
 <li><strong>Lastikler:</strong> Dişe, yanaktaki şişliğe ve aynı aksta aynı lastik olup olmadığına bakın.</li>
-<li><strong>Uyarı lambaları:</strong> Kontağı açın. Motor çalıştıktan sonra ABS, hava yastığı veya motor lambası sönmüyorsa not edin.</li>
+<li><strong>Uyarı lambaları:</strong> Kontağı açın. Motor çalıştıktan sonra ABS, hava yastığı veya motor lambası sönmüyorsa not edin. Anlamları: <a href="/blog/araba-ikaz-lambalari-anlamlari/">ikaz lambaları rehberi</a>.</li>
 <li><strong>El freni:</strong> Hafif eğimde aracın kayıp kaymadığına bakın. Bunu boş ve güvenli bir yerde yapın.</li>
 <li><strong>Yer:</strong> Araç gece durduktan sonra altında yağ veya su izi olup olmadığını kontrol edin.</li>
 </ol>

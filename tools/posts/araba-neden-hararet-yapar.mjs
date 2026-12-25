@@ -1,6 +1,7 @@
 export default {
   slug: 'araba-neden-hararet-yapar',
   date: '2026-12-24',
+  modified: '2026-12-25',
   tag: 'Arıza Rehberi',
   title: 'Araba Neden Hararet Yapar? Belirtileri ve Yolda Yapmanız Gerekenler',
   metaTitle: 'Araba Neden Hararet Yapar? Ne Yapmalısınız?',
@@ -111,7 +112,7 @@ Araba, motorun ürettiği ısı dışarı atılamadığında hararet yapar. En s
 <p>Göstergenin kendisi veya sensörü de yanlış bilgi verebilir. Buna karar vermek için sıcaklık arıza tespit cihazıyla okunur. Siz yoldayken göstergeyi doğru kabul edin ve durun.</p>
 
 <h2 id="gosterge-yok">Aracımda hararet göstergesi yok, nasıl anlarım?</h2>
-<p>Yeni araçların bir bölümünde ibre yerine yalnızca ikaz lambası vardır. Mavi termometre simgesi motorun henüz soğuk olduğunu, <strong>kırmızı</strong> simge aşırı ısındığını gösterir. Kırmızı lamba yandığında beklemeden durun, çünkü ibreli araçtaki gibi yavaş yavaş uyaran bir ara bölge yoktur. Performansın aniden düşmesi, kaputtan gelen tatlımsı koku ve kaloriferin birden soğuk üflemesi de uyarı sayılır. Son belirti, sistemde sıvının çok azaldığını düşündürür.</p>
+<p>Yeni araçların bir bölümünde ibre yerine yalnızca ikaz lambası vardır. Mavi termometre simgesi motorun henüz soğuk olduğunu, <strong>kırmızı</strong> simge aşırı ısındığını gösterir. Kırmızı lamba yandığında beklemeden durun, çünkü ibreli araçtaki gibi yavaş yavaş uyaran bir ara bölge yoktur. Performansın aniden düşmesi, kaputtan gelen tatlımsı koku ve kaloriferin birden soğuk üflemesi de uyarı sayılır. Son belirti, sistemde sıvının çok azaldığını düşündürür; ayrıntısı <a href="/blog/araba-kaloriferi-isitmiyor-cam-bugusu/">kalorifer rehberimizde</a>. Diğer semboller için <a href="/blog/araba-ikaz-lambalari-anlamlari/">ikaz lambaları ve anlamları</a> yazısına bakın.</p>
 
 <h2 id="devam-edilirse">Hararetli araçla devam edilirse ne olur?</h2>
 

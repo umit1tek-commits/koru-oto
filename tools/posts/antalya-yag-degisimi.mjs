@@ -1,6 +1,7 @@
 export default {
   slug: 'antalya-yag-degisimi',
   date: '2026-12-16',
+  modified: '2026-12-25',
   tag: 'Yağ Değişimi Rehberi',
   title: "Antalya Yağ Değişimi Rehberi: Kaç Km'de Yapılır, Hangi Yağ Seçilir?",
   metaTitle: 'Antalya Yağ Değişimi: Ne Zaman, Hangi Yağ?',
@@ -62,7 +63,7 @@ export default {
 <p>Turbo beslemeli motorlarda gecikmenin bedeli daha ağırdır. Turbonun mili çok yüksek hızda döner ve soğuması da yağlanması da motor yağına bağlıdır.</p>
 
 <h3>Yağ ikaz lambası yanarsa</h3>
-<p>Kırmızı yağ lambası, değişim zamanının geldiğini hatırlatan bir uyarı değildir; <strong>yağ basıncının düştüğünü</strong> bildirir. Güvenli bir yerde durun ve motoru hemen kapatın. Yağ seviyesine bakın, tamamladıktan sonra lamba sönmüyorsa aracı çalıştırmayın. "Servise kadar gideyim" düşüncesi birkaç dakikada motoru bitirebilir.</p>
+<p>Kırmızı yağ lambası, değişim zamanının geldiğini hatırlatan bir uyarı değildir; <strong>yağ basıncının düştüğünü</strong> bildirir. Güvenli bir yerde durun ve motoru hemen kapatın. Yağ seviyesine bakın, tamamladıktan sonra lamba sönmüyorsa aracı çalıştırmayın. "Servise kadar gideyim" düşüncesi birkaç dakikada motoru bitirebilir. Diğer uyarılar için <a href="/blog/araba-ikaz-lambalari-anlamlari/">ikaz lambaları rehberimize</a> bakın.</p>
 
 <h3>Yağ değişimi kaç km geçebilir?</h3>
 <p>Bunun güvenli bir sınırı yoktur. Birkaç yüz kilometrelik gecikme çoğu motorda sorun çıkarmaz, ama bunu alışkanlık haline getirmek aşınmayı biriktirir. Garantisi süren bir araçta gecikme, garanti konusunda da sorun yaratabilir. En kolay çözüm, sonraki bakımı kilometre dolmadan 500–1.000 km önce planlamaktır.</p>

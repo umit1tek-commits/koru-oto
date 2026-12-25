@@ -1,6 +1,7 @@
 export default {
   slug: 'antalya-oto-klima',
   date: '2026-12-15',
+  modified: '2026-12-25',
   tag: 'Klima Rehberi',
   title: "Antalya Oto Klima Rehberi: Gaz Dolumu, Klima Bakımı ve Soğutmama Nedenleri",
   metaTitle: 'Antalya Oto Klima: Gaz Dolumu ve Bakım Rehberi',
@@ -117,7 +118,7 @@ Oto klima gazı yakıt gibi tüketilmez; belirgin şekilde azaldıysa sistemde <
 <h2 id="ne-zaman">Antalya'da klima bakımı ne zaman yapılmalı?</h2>
 
 <p>Gaz için sabit bir dolum takvimi yoktur. Aracınızın bakım kitapçığındaki aralığa uyun; soğutma zayıfladığında ise bu tarihi beklemeyin. Klimanın çok çalıştığı Antalya'da yılda bir, yaz öncesi kontrol yaptırmanızı öneririz. Bunun için en uygun dönem <strong>mart–mayıs arasıdır</strong>. Bir sorun çıkarsa parçayı beklemek için zamanınız olur ve sıcak bastırmadan klimanız hazır olur.</p>
-<p>Kışın da klimayı ayda birkaç kez on dakika kadar çalıştırın. Bu, sistemdeki yağı dolaştırır ve contaların kurumasını önlemeye yardımcı olur. Klima havanın nemini de aldığı için yağmurlu günlerde buğulanan camları daha hızlı açar.</p>
+<p>Kışın da klimayı ayda birkaç kez on dakika kadar çalıştırın. Bu, sistemdeki yağı dolaştırır ve contaların kurumasını önlemeye yardımcı olur. Klima havanın nemini de aldığı için yağmurlu günlerde buğulanan camları daha hızlı açar. Doğru ayarlar: <a href="/blog/araba-kaloriferi-isitmiyor-cam-bugusu/">cam buğusu ve kalorifer rehberi</a>.</p>
 
 <h3>Yaz gelmeden 5 dakikalık deneme</h3>
 <p>Nisan ayında ılık bir günde klimayı en düşük sıcaklıkta çalıştırıp on dakika kadar sürün. Havanın soğuması, üfleme gücü, koku ve ses: Dördüne de dikkat edin. Birinde sorun varsa servise sıcaklar başlamadan gelirsiniz ve parça beklemek gerekse bile aracı klimasız kullanmanız gerekmez.</p>

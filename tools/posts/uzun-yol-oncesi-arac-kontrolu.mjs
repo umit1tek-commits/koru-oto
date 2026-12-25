@@ -1,6 +1,7 @@
 export default {
   slug: 'uzun-yol-oncesi-arac-kontrolu',
   date: '2026-12-24',
+  modified: '2026-12-25',
   tag: 'Yol Hazırlığı',
   title: 'Uzun Yol Öncesi Araç Kontrolü: Yola Çıkmadan Araçta Nelere Bakılır?',
   metaTitle: 'Uzun Yol Öncesi Araç Kontrolü: Nelere Bakılır?',
@@ -85,7 +86,7 @@ Uzun yoldan <strong>en az bir hafta önce</strong> lastikleri, frenleri, ön tak
 <li>Basıncı <strong>soğuk lastikte</strong> ölçün. Birkaç kilometre sürdükten sonra değer yükselir ve yanıltır.</li>
 <li>Kapı içindeki etikette iki değer varsa dolu araçta <strong>tam yük</strong> değerini kullanın.</li>
 <li>Aynı akstaki iki lastik eşit olmalıdır.</li>
-<li>Basınç uyarı lambasına güvenip ölçümü atlamayın. Continental'e göre sistem, basınç önerilenin yüzde 25 altına indiğinde uyarır.</li>
+<li>Basınç uyarı lambasına güvenip ölçümü atlamayın. Continental'e göre sistem, basınç önerilenin yüzde 25 altına indiğinde uyarır. Bkz. <a href="/blog/lastik-basinci-kac-bar-olmali/">lastik basıncı rehberi</a>.</li>
 <li>Stepnenin havasını da ölçün. Küçük tip stepnenin hız sınırı üzerinde yazar.</li>
 </ul>
 

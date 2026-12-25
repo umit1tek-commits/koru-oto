@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-oto-tamir',
   date: '2026-12-14',
-  modified: '2026-12-24',
+  modified: '2026-12-25',
   tag: 'Tamir Rehberi',
   title: 'Antalya Oto Tamir: Güvenilir Tamirci Nasıl Seçilir, Hangi Arıza Neyi Anlatır?',
   metaTitle: 'Antalya Oto Tamir ve Güvenilir Tamirci Seçimi Rehberi',
@@ -50,7 +50,7 @@ Antalya'da oto tamir için güvenilir tamirci; arızayı <strong>kontrol etmeden
 <tr><td>Aracın sağa veya sola çekmesi</td><td>Rot ayarı bozukluğu, lastik basınç farkı, fren kaliperi</td><td>Kısa sürede kontrol</td></tr>
 <tr><td>Lastikte düzensiz aşınma</td><td>Rot ayarı, yanlış hava basıncı, amortisör</td><td>Planlı kontrol</td></tr>
 <tr><td>Çukurda "tak tak" sesi</td><td>Rotil, rot başı, salıncak burcu, amortisör</td><td>Kısa sürede kontrol</td></tr>
-<tr><td>Motor arıza lambası yanıyor</td><td>Sensör, ateşleme, yakıt veya emisyon sistemi</td><td>Lamba yanıp sönüyorsa acil</td></tr>
+<tr><td>Motor arıza lambası yanıyor</td><td>Sensör, ateşleme, yakıt veya emisyon sistemi</td><td>Lamba yanıp sönüyorsa acil; bkz. <a href="/blog/araba-ikaz-lambalari-anlamlari/">ikaz lambaları</a></td></tr>
 <tr><td>Klima soğutmuyor / kötü koku</td><td>Gaz eksikliği, kirli polen filtresi, bakteri</td><td>Planlı bakım</td></tr>
 </tbody></table></div>
 

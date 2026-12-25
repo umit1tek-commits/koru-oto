@@ -46,7 +46,8 @@
 .prose > * + * { margin-top: 1.1em; }
 .prose h2 { font-family: var(--font-head); font-weight: 800; text-transform: uppercase; font-size: clamp(1.6rem, 3vw, 2.2rem); line-height: 1.08; color: var(--paper-ink); margin-top: 2.1em; scroll-margin-top: calc(var(--header-h) + 16px); }
 .prose h3 { font-size: 1.18rem; font-weight: 700; color: var(--paper-ink); margin-top: 1.6em; }
-.prose p, .prose li { margin: 0; }
+:where(.prose p), .prose li { margin: 0; }
+.prose h2 + p, .prose h3 + p { margin-top: .6em; }
 .prose ul, .prose ol { padding-left: 1.3em; display: grid; gap: .5em; }
 .prose li::marker { color: var(--red); font-weight: 700; }
 .prose a { color: var(--red-dark); font-weight: 600; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; }

@@ -1,6 +1,7 @@
 export default {
   slug: 'lastik-omru-uretim-tarihi-ebat',
   date: '2026-12-23',
+  modified: '2026-12-25',
   tag: 'Lastik Bilgisi',
   title: 'Lastik Ömrü Kaç Yıl? Üretim Tarihi ve Lastik Ebadı Nasıl Okunur?',
   metaTitle: 'Lastik Ömrü Kaç Yıl? Üretim Tarihi ve Ebat',
@@ -169,7 +170,7 @@ Binek lastiği ortalama <strong>4–6 yıl veya 40.000–65.000 km</strong> kull
 
 <h2 id="omru-uzatmak">Lastik ömrünü uzatan 5 alışkanlık</h2>
 <ul>
-<li>Hava basıncını sık ölçün. Continental 15 günde bir kontrol öneriyor; ölçüm soğuk lastikte yapılır.</li>
+<li>Hava basıncını sık ölçün. Continental 15 günde bir kontrol öneriyor; ölçüm soğuk lastikte yapılır. Adımlar <a href="/blog/lastik-basinci-kac-bar-olmali/">lastik basıncı rehberimizde</a>.</li>
 <li>Yaklaşık her 10.000 km'de bir lastiklerin yerini değiştirin.</li>
 <li>Yılda bir rot ve balans kontrolü yaptırın.</li>
 <li>Kaldırıma dik ve yavaş çıkın, yanağı sürtmeyin.</li>
