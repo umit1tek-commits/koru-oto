@@ -2,43 +2,58 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://koruoto.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://koruoto.com/hizmetler/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://koruoto.com/klima/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://koruoto.com/ariza-belirtileri/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://koruoto.com/kampanyalar/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://koruoto.com/hakkimizda/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://koruoto.com/iletisim/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://koruoto.com/blog/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://koruoto.com/blog/araba-neden-titrer/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://koruoto.com/blog/lastik-asinmasi-rotasyon/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://koruoto.com/blog/vites-zor-geciyor-debriyaj-sertlesmesi/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://koruoto.com/blog/araba-ikaz-lambalari-anlamlari/</loc>
@@ -52,7 +67,7 @@
   </url>
   <url>
     <loc>https://koruoto.com/blog/lastik-basinci-kac-bar-olmali/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -77,7 +92,7 @@
   </url>
   <url>
     <loc>https://koruoto.com/blog/lastik-omru-uretim-tarihi-ebat/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -107,12 +122,12 @@
   </url>
   <url>
     <loc>https://koruoto.com/blog/antalya-fren-balata/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://koruoto.com/blog/antalya-baski-balata/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -127,7 +142,7 @@
   </url>
   <url>
     <loc>https://koruoto.com/blog/antalya-lastikci/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -137,7 +152,7 @@
   </url>
   <url>
     <loc>https://koruoto.com/blog/antalya-rot-balans/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -147,7 +162,7 @@
   </url>
   <url>
     <loc>https://koruoto.com/blog/antalya-oto-tamir/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <priority>0.8</priority>
   </url>
 </urlset>

@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-rot-balans',
   date: '2026-12-15',
-  modified: '2026-12-22',
+  modified: '2026-12-27',
   tag: 'Rot Balans Rehberi',
   title: "Antalya Rot Balans Rehberi: Ne Zaman Yapılır, Nasıl Anlaşılır, Fiyatı Ne Belirler?",
   metaTitle: 'Antalya Rot Balans: Belirtiler, Süre ve Fiyat',
@@ -60,7 +60,7 @@ Rot ayarı tekerleklerin <strong>açısını</strong>, balans ise lastik ve jant
 <p>Düz ve güvenli bir yolda direksiyonu gevşek tuttuğunuzda araç hep aynı yöne gidiyorsa ilk bakılacak şey lastik basınçlarıdır. Basınçlar eşitse rot ayarı kontrol edilir. Yolların yağmur suyu için hafif eğimli yapıldığını unutmayın; değerlendirmeyi tek bir yola göre yapmayın.</p>
 
 <h3>Direksiyon belirli bir hızda titriyor</h3>
-<p>Titreme belli bir hızda başlayıp hız değişince azalıyorsa balans ilk şüphelidir. Yalnızca fren yaparken titreme oluyorsa sebep genellikle balans değil, fren diskidir.</p>
+<p>Titreme belli bir hızda başlayıp hız değişince azalıyorsa balans ilk şüphelidir. Yalnızca fren yaparken titreme oluyorsa sebep genellikle balans değil, fren diskidir. Bütün durumlar için: <a href="/blog/araba-neden-titrer/">araba neden titrer?</a></p>
 
 <h3>Direksiyon düz giderken eğri duruyor</h3>
 <p>Araç düz gidiyor ama direksiyon ortada değilse ön düzen bozulmuş olabilir. Ön takımda yapılan bir değişimden sonra da görülebilir.</p>

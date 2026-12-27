@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-oto-tamir',
   date: '2026-12-14',
-  modified: '2026-12-25',
+  modified: '2026-12-27',
   tag: 'Tamir Rehberi',
   title: 'Antalya Oto Tamir: Güvenilir Tamirci Nasıl Seçilir, Hangi Arıza Neyi Anlatır?',
   metaTitle: 'Antalya Oto Tamir ve Güvenilir Tamirci Seçimi Rehberi',
@@ -55,13 +55,13 @@ Antalya'da oto tamir için güvenilir tamirci; arızayı <strong>kontrol etmeden
 </tbody></table></div>
 
 <h3>Direksiyon titremesi ve aracın bir yana çekmesi</h3>
-<p>Bu iki belirti genellikle ön düzenle ilgilidir. Belirli hızlarda (çoğunlukla 80–110 km/s) ortaya çıkan titreme balans, sürekli bir yana çekme ise rot ayarı ihtimalini güçlendirir. Kaldırım ya da çukur darbesi sonrası başlayan titremede jant eğilmiş olabilir; bu durumda <a href="/#hizmetler">jant doğrultma</a> ve ardından balans gerekir.</p>
+<p>Bu iki belirti genellikle ön düzenle ilgilidir. Belirli hızlarda (çoğunlukla 80–110 km/s) ortaya çıkan titreme balans, sürekli bir yana çekme ise rot ayarı ihtimalini güçlendirir. Kaldırım ya da çukur darbesi sonrası başlayan titremede jant eğilmiş olabilir; bu durumda <a href="/#hizmetler">jant doğrultma</a> ve ardından balans gerekir. Titremeyi anına göre ayırmak için <a href="/blog/araba-neden-titrer/">titreme rehberimize</a> bakın.</p>
 
 <h3>Fren sesleri</h3>
 <p>Balataların çoğunda, balata bitmek üzereyken diske sürtünerek ses çıkaran küçük bir uyarı metali bulunur. Frenlemede duyduğunuz ince, metalik cızırtı bu uyarıdır. Ses kalınlaşıp "taşlama" hissine dönüştüyse balata tamamen bitmiş ve disk zarar görmeye başlamış olabilir. Bu noktada <a href="/#hizmetler">fren balata değişimi</a> ertelenmemelidir.</p>
 
 <h3>Düzensiz lastik aşınması</h3>
-<p>Lastiğin yalnızca iç ya da dış kenarının aşınması rot ayarına, ortasının aşınması fazla hava basıncına, iki kenarının birden aşınması ise düşük basınca işaret eder. Türkiye'de otomobillerde lastik diş derinliği yasal olarak 1,6 mm'nin altına düşmemelidir; ancak güvenli sürüş için lastiği bu sınıra gelmeden yenilemek gerekir.</p>
+<p>Lastiğin yalnızca iç ya da dış kenarının aşınması rot ayarına, ortasının aşınması fazla hava basıncına, iki kenarının birden aşınması ise düşük basınca işaret eder. Türkiye'de otomobillerde lastik diş derinliği yasal olarak 1,6 mm'nin altına düşmemelidir; ancak güvenli sürüş için lastiği bu sınıra gelmeden yenilemek gerekir. İzlerin tamamı <a href="/blog/lastik-asinmasi-rotasyon/">lastik aşınması rehberimizde</a>.</p>
 
 <h2 id="guvenilir-tamirci">Antalya'da güvenilir tamirci nasıl anlaşılır?</h2>
 

@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-lastikci',
   date: '2026-12-15',
-  modified: '2026-12-25',
+  modified: '2026-12-27',
   tag: 'Lastik Rehberi',
   title: "Antalya Lastikçi Rehberi: Kepez'de Lastik Değişimi, Tamiri ve Doğru Lastik Seçimi",
   metaTitle: "Antalya Lastikçi Rehberi: Kepez'de Lastik Seçimi",
@@ -105,7 +105,7 @@ export default {
 <li><strong>Bu lastiğin üretim tarihi ne?</strong> DOT kodunu montajdan önce görün.</li>
 <li><strong>Fiyata neler dahil?</strong> Montaj, balans, sibop ve eski lastiğin sökülmesi ayrı mı, toplam fiyatın içinde mi?</li>
 <li><strong>Montajdan sonra balans yapılıyor mu?</strong> Sökülüp takılan her lastikte balans kontrol edilmelidir.</li>
-<li><strong>Rot ayarına da bakılabiliyor mu?</strong> Eski lastik tek taraflı aşındıysa, sebep giderilmeden takılan yeni lastik de aynı şekilde aşınır.</li>
+<li><strong>Rot ayarına da bakılabiliyor mu?</strong> Eski lastik tek taraflı aşındıysa, sebep giderilmeden takılan yeni lastik de aynı şekilde aşınır. Bkz. <a href="/blog/lastik-asinmasi-rotasyon/">lastik neden içten aşınır?</a></li>
 <li><strong>Tamir mümkün mü?</strong> Yeni lastik önerilmeden önce bunun nedenini dinleyin.</li>
 <li><strong>Garanti belgesi veriliyor mu?</strong> Fatura ve garanti belgesini saklayın.</li>
 </ol>

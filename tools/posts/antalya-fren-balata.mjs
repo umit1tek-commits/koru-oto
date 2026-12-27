@@ -1,6 +1,7 @@
 export default {
   slug: 'antalya-fren-balata',
   date: '2026-12-17',
+  modified: '2026-12-27',
   tag: 'Fren Rehberi',
   title: 'Antalya Fren Balata Değişimi: Bittiği Nasıl Anlaşılır, Kaç Km Gider?',
   metaTitle: 'Antalya Fren Balata Değişimi: Ne Zaman?',
@@ -40,7 +41,7 @@ Frende <strong>ince metalik gıcırtı</strong> duyuyorsanız veya balata kalın
 <tr><td>Frende ince gıcırtı</td><td>Balata uyarı sacı diske değiyor</td><td>Kısa sürede kontrol</td></tr>
 <tr><td>Kalın sürtünme, taşlama sesi</td><td>Balata tamamen bitmiş</td><td>Aracı kullanmayın</td></tr>
 <tr><td>Panelde balata uyarısı</td><td>Aşınma sensörü devrede</td><td>Kısa sürede kontrol</td></tr>
-<tr><td>Frende pedal veya direksiyon titremesi</td><td>Diskte düzensiz yüzey</td><td>Planlı kontrol</td></tr>
+<tr><td>Frende pedal veya direksiyon titremesi</td><td>Diskte düzensiz yüzey; bkz. <a href="/blog/araba-neden-titrer/">araba neden titrer</a></td><td>Planlı kontrol</td></tr>
 <tr><td>Araç frende bir yana çekiyor</td><td>Takılan kaliper, yağlanmış balata</td><td>Kısa sürede kontrol</td></tr>
 <tr><td>Pedal yumuşak, dibe iniyor</td><td>Hidrolik kaçağı, sistemde hava</td><td>Aracı kullanmayın</td></tr>
 <tr><td>Yanık kokusu, tek jantta aşırı ısı</td><td>Bırakmayan kaliper veya el freni</td><td>Durup soğumasını bekleyin</td></tr>

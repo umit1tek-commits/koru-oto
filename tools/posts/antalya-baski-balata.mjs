@@ -1,6 +1,7 @@
 export default {
   slug: 'antalya-baski-balata',
   date: '2026-12-16',
+  modified: '2026-12-27',
   tag: 'Debriyaj Rehberi',
   title: "Antalya Baskı Balata ve Debriyaj Değişimi: Bittiği Nasıl Anlaşılır?",
   metaTitle: 'Antalya Baskı Balata ve Debriyaj Değişimi',
@@ -60,7 +61,7 @@ Gaza bastığınızda <strong>devir yükseliyor ama araç hızlanmıyorsa</stron
 <tr><td>Pedal yumuşak, dipte kalıyor</td><td>Hidrolik kaçağı veya sistemde hava</td></tr>
 </tbody></table></div>
 
-<p>Tablodaki belirtilerin hepsi balatanın bittiği anlamına gelmez. Örneğin pedalın yumuşaması çoğunlukla hidrolik sistemle ilgilidir ve şanzıman sökülmeden çözülebilir. Doğru teşhis bu yüzden önemlidir: Set değişir, ama sorun merkez pompasındaysa şikâyet devam eder.</p>
+<p>Tablodaki belirtilerin hepsi balatanın bittiği anlamına gelmez. Örneğin pedalın yumuşaması çoğunlukla hidrolik sistemle ilgilidir ve şanzıman sökülmeden çözülebilir. Doğru teşhis bu yüzden önemlidir: Set değişir, ama sorun merkez pompasındaysa şikâyet devam eder. Şikâyetten nedene gitmek için <a href="/blog/vites-zor-geciyor-debriyaj-sertlesmesi/">vites neden zor geçer</a> rehberine bakın.</p>
 
 <h3>Debriyajın kaçırdığını kendiniz nasıl fark edersiniz?</h3>
 <p>En güvenilir gözlem, normal sürüş sırasında yapılır. Boş ve güvenli bir yolda, yüksek bir viteste ve düşük devirde giderken gaza kararlı şekilde basın. Sağlam bir debriyajda devir ve hız birlikte, yavaş yavaş artar. Devir ibresi aniden yükselip araç aynı hızda kalıyorsa kayma vardır. Hafif bir yokuşta fark daha kolay anlaşılır.</p>

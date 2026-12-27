@@ -1,7 +1,7 @@
 export default {
   slug: 'lastik-omru-uretim-tarihi-ebat',
   date: '2026-12-23',
-  modified: '2026-12-25',
+  modified: '2026-12-27',
   tag: 'Lastik Bilgisi',
   title: 'Lastik Ömrü Kaç Yıl? Üretim Tarihi ve Lastik Ebadı Nasıl Okunur?',
   metaTitle: 'Lastik Ömrü Kaç Yıl? Üretim Tarihi ve Ebat',
@@ -150,7 +150,7 @@ Binek lastiği ortalama <strong>4–6 yıl veya 40.000–65.000 km</strong> kull
 
 <h3>Evde nasıl ölçülür?</h3>
 <p>En doğru yol küçük bir derinlik ölçerdir. Ölçümü lastiğin iç, orta ve dış kanalında ayrı ayrı yapın. Aletiniz yoksa ana kanalların içindeki küçük kabartılara bakın: Diş bu kabartılarla aynı seviyeye indiyse lastik yasal sınırdadır.</p>
-<p>Üç ölçüm birbirinden farklıysa sebep lastik değildir. Orta kısım aşındıysa basınç yüksek, iki kenar aşındıysa basınç düşük kalmış olabilir. Tek kenarda aşınma ise çoğunlukla <a href="/blog/antalya-rot-balans/">rot ayarı</a> veya <a href="/blog/antalya-on-takim/">ön takım boşluğu</a> işaretidir.</p>
+<p>Üç ölçüm birbirinden farklıysa sebep lastik değildir. Orta kısım aşındıysa basınç yüksek, iki kenar aşındıysa basınç düşük kalmış olabilir. Tek kenarda aşınma ise çoğunlukla <a href="/blog/antalya-rot-balans/">rot ayarı</a> veya <a href="/blog/antalya-on-takim/">ön takım boşluğu</a> işaretidir. Ayrıntılı tablo ve rotasyon düzeni: <a href="/blog/lastik-asinmasi-rotasyon/">lastik aşınması ve rotasyon</a>.</p>
 
 <h2 id="balon">Sıfır lastik balon yaptı: neden olur, ne yapılır?</h2>
 
