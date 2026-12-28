@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-yag-degisimi',
   date: '2026-12-16',
-  modified: '2026-12-25',
+  modified: '2026-12-28',
   tag: 'Yağ Değişimi Rehberi',
   title: "Antalya Yağ Değişimi Rehberi: Kaç Km'de Yapılır, Hangi Yağ Seçilir?",
   metaTitle: 'Antalya Yağ Değişimi: Ne Zaman, Hangi Yağ?',
@@ -109,7 +109,7 @@ export default {
 <h3>Aynı anda kontrol edilmesi gereken filtreler</h3>
 <ul>
 <li><strong>Hava filtresi:</strong> Bosch'a göre tıkalı bir hava filtresi yakıt tüketimini artırabilir ve güç kaybına yol açabilir.</li>
-<li><strong>Polen filtresi:</strong> Yılda bir veya 15.000 km'de bir değişimi önerilir. Klimayla ilişkisini <a href="/blog/antalya-oto-klima/">Antalya oto klima rehberimizde</a> anlattık.</li>
+<li><strong>Polen filtresi:</strong> Yılda bir veya 15.000 km'de bir <a href="/blog/polen-filtresi-klima-kokusu/">değişimi</a> önerilir. Klimayla ilişkisini <a href="/blog/antalya-oto-klima/">Antalya oto klima rehberimizde</a> anlattık.</li>
 <li><strong>Yakıt filtresi:</strong> Özellikle dizel araçlarda kılavuzdaki aralığa uyulmalıdır.</li>
 </ul>
 

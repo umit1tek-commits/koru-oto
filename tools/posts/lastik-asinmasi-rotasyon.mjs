@@ -1,6 +1,7 @@
 export default {
   slug: 'lastik-asinmasi-rotasyon',
   date: '2026-12-27',
+  modified: '2026-12-28',
   tag: 'Lastik',
   title: 'Lastik Neden İçten veya Dıştan Aşınır, Rotasyon Ne Zaman Yapılır?',
   metaTitle: 'Lastik Neden İçten Aşınır? Rotasyon Kaç Km?',
@@ -75,7 +76,7 @@ Lastiğin <strong>tek kenarı</strong> aşınıyorsa rot ayarı veya ön takım,
 
 <h2 id="orta-kenar">Orta ve iki kenar: basıncın izi</h2>
 
-<p>Fazla şişirilmiş lastik ortasından bombeleşir, yük orta banda toplanır. Az şişirilmiş lastik ise ortadan çöker ve iki omzuna basar. Continental, orta aşınmasının yalnızca basınçtan gelmeyebileceğini de belirtiyor: Güçlü motorlu araçlarda sık ve sert kalkışlar çeker tekerleğin ortasını hızla aşındırır.</p>
+<p>Fazla şişirilmiş lastik ortasından bombeleşir, yük orta banda toplanır. Az şişirilmiş lastik ise ortadan çöker ve iki omzuna basar. Continental, orta aşınmasının yalnızca basınçtan gelmeyebileceğini de belirtiyor: Güçlü motorlu araçlarda sık ve sert kalkışlar çeker tekerleğin ortasını hızla aşındırır. Torku anında veren elektrikli araçlar için <a href="/blog/elektrikli-arac-lastigi/">elektrikli araç lastiği rehberimize</a> bakın.</p>
 
 <p>Doğru değer aracın etiketinde yazar. Nasıl ölçüleceğini ve lambanın ne zaman yandığını <a href="/blog/lastik-basinci-kac-bar-olmali/">lastik basıncı rehberimizde</a> anlattık.</p>
 

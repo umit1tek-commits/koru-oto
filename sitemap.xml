@@ -2,43 +2,53 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://koruoto.com/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://koruoto.com/hizmetler/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://koruoto.com/klima/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://koruoto.com/ariza-belirtileri/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://koruoto.com/kampanyalar/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://koruoto.com/hakkimizda/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://koruoto.com/iletisim/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://koruoto.com/blog/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://koruoto.com/blog/elektrikli-arac-lastigi/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://koruoto.com/blog/polen-filtresi-klima-kokusu/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://koruoto.com/blog/araba-neden-titrer/</loc>
@@ -47,7 +57,7 @@
   </url>
   <url>
     <loc>https://koruoto.com/blog/lastik-asinmasi-rotasyon/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -62,7 +72,7 @@
   </url>
   <url>
     <loc>https://koruoto.com/blog/araba-kaloriferi-isitmiyor-cam-bugusu/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -82,17 +92,17 @@
   </url>
   <url>
     <loc>https://koruoto.com/blog/antalya-dort-mevsim-yaz-lastigi/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://koruoto.com/blog/antalya-periyodik-bakim/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://koruoto.com/blog/lastik-omru-uretim-tarihi-ebat/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -137,7 +147,7 @@
   </url>
   <url>
     <loc>https://koruoto.com/blog/antalya-yag-degisimi/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
@@ -147,7 +157,7 @@
   </url>
   <url>
     <loc>https://koruoto.com/blog/antalya-oto-klima/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <priority>0.8</priority>
   </url>
   <url>

@@ -1,6 +1,7 @@
 export default {
   slug: 'araba-kaloriferi-isitmiyor-cam-bugusu',
   date: '2026-12-25',
+  modified: '2026-12-28',
   tag: 'Kış Rehberi',
   title: 'Araba Kaloriferi Neden Isıtmaz, Camlar Neden Buğu Yapar?',
   metaTitle: 'Araba Kaloriferi Neden Isıtmaz? Cam Buğusu',
@@ -90,7 +91,7 @@ Araba kaloriferi çoğunlukla <strong>eksik soğutma sıvısı, açık kalan ter
 <p>Rölantide soğuyan, gaza basınca ısınan kalorifer dolaşımın zayıf olduğunu düşündürür. Devir yükselince pompa sıvıyı daha hızlı iter ve petek geçici olarak ısınır. En sık nedenler azalan sıvı, sistemde kalan hava ve yıpranmış devirdaim pompasıdır. Bu belirtiyi hafife almayın, çünkü aynı neden yazın hararet olarak karşınıza çıkabilir.</p>
 
 <h3>Hava az geliyorsa</h3>
-<p>Hava sıcak ama zayıfsa sorun ısıtmada değil, akıştadır. Önce polen filtresine bakılır; yaprak ve tozla dolmuş bir filtre fanın sesini artırır, üflemeyi azaltır. Filtre temizse fan motoru, fan direnci ve ön camın altındaki hava girişi kontrol edilir. Fan yalnızca en yüksek kademede çalışıyorsa direnç arızası olasıdır.</p>
+<p>Hava sıcak ama zayıfsa sorun ısıtmada değil, akıştadır. Önce polen filtresine bakılır; yaprak ve tozla dolmuş bir filtre fanın sesini artırır, üflemeyi azaltır (bkz. <a href="/blog/polen-filtresi-klima-kokusu/">polen filtresi ne zaman değişir</a>). Filtre temizse fan motoru, fan direnci ve ön camın altındaki hava girişi kontrol edilir. Fan yalnızca en yüksek kademede çalışıyorsa direnç arızası olasıdır.</p>
 
 <h2 id="evde-kontrol">Servise gitmeden 5 dakikalık kontrol</h2>
 

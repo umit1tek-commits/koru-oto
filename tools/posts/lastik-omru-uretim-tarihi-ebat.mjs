@@ -1,7 +1,7 @@
 export default {
   slug: 'lastik-omru-uretim-tarihi-ebat',
   date: '2026-12-23',
-  modified: '2026-12-27',
+  modified: '2026-12-28',
   tag: 'Lastik Bilgisi',
   title: 'Lastik Ömrü Kaç Yıl? Üretim Tarihi ve Lastik Ebadı Nasıl Okunur?',
   metaTitle: 'Lastik Ömrü Kaç Yıl? Üretim Tarihi ve Ebat',
@@ -123,7 +123,7 @@ Binek lastiği ortalama <strong>4–6 yıl veya 40.000–65.000 km</strong> kull
 
 <h3>Yanaktaki diğer yazılar</h3>
 <ul>
-<li><strong>XL veya Extra Load:</strong> Aynı ölçüdeki standart lastikten daha fazla yük taşıyan, güçlendirilmiş lastik</li>
+<li><strong>XL veya Extra Load:</strong> Aynı ölçüdeki standart lastikten daha fazla yük taşıyan, güçlendirilmiş lastik. Bundan da yüksek yük için HL işareti kullanılır; ayrıntısı <a href="/blog/elektrikli-arac-lastigi/">elektrikli araç lastiği rehberimizde</a></li>
 <li><strong>RFT, SSR, Run Flat:</strong> Hava kaybettiğinde sınırlı hız ve mesafede gidebilen lastik; marka adına göre kısaltma değişir</li>
 <li><strong>M+S ve kar tanesi:</strong> Kış şartına uygunluk işaretleri. Ayrıntısı <a href="/blog/antalya-kis-lastigi/">kış lastiği rehberimizde</a></li>
 <li><strong>Outside / Inside:</strong> Lastiğin hangi yüzünün dışarı bakacağı</li>

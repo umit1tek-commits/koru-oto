@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-oto-klima',
   date: '2026-12-15',
-  modified: '2026-12-25',
+  modified: '2026-12-28',
   tag: 'Klima Rehberi',
   title: "Antalya Oto Klima Rehberi: Gaz Dolumu, Klima Bakımı ve Soğutmama Nedenleri",
   metaTitle: 'Antalya Oto Klima: Gaz Dolumu ve Bakım Rehberi',
@@ -110,7 +110,7 @@ Oto klima gazı yakıt gibi tüketilmez; belirgin şekilde azaldıysa sistemde <
 <p>Polen filtresi dışarıdan gelen tozu ve poleni tutar. Tıkandığında hem hava akışı düşer hem de koku artar. Bosch, filtrenin yılda bir veya her 15.000 km'de bir değiştirilmesini öneriyor.</p>
 
 <h3>Ozon ile dezenfeksiyon</h3>
-<p>Ozon uygulaması, kabinde ve hava kanallarında koku yapan etkenlere karşı kullanılır. Uygulama sırasında araçta kimse bulunmamalı, sonrasında kabin iyice havalandırılmalıdır. Filtre kirliyse yalnızca ozon yapmak kokuyu kalıcı olarak çözmez; ikisi birlikte düşünülmelidir.</p>
+<p>Ozon uygulaması, kabinde ve hava kanallarında koku yapan etkenlere karşı kullanılır. Uygulama sırasında araçta kimse bulunmamalı, sonrasında kabin iyice havalandırılmalıdır. Filtre kirliyse yalnızca ozon yapmak kokuyu kalıcı olarak çözmez; ikisi birlikte düşünülmelidir. Doğru sırayı <a href="/blog/polen-filtresi-klima-kokusu/">polen filtresi ve klima kokusu rehberimizde</a> anlattık.</p>
 
 <h3>Kokuyu önleyen küçük alışkanlık</h3>
 <p>Varmadan birkaç dakika önce A/C düğmesini kapatıp fanı açık bırakın. Evaporatörün üzerindeki nem kurur, küf oluşması zorlaşır.</p>

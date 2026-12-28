@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-periyodik-bakim',
   date: '2026-12-23',
-  modified: '2026-12-24',
+  modified: '2026-12-28',
   tag: 'Periyodik Bakım',
   title: "Antalya'da Periyodik Bakım: Kaç Ayda Bir Yapılır, Hangi Km'de Ne Değişir?",
   metaTitle: "Antalya Periyodik Bakım: Ne Zaman, Ne Değişir?",
@@ -63,7 +63,7 @@ Periyodik bakım çoğu araçta <strong>yılda bir veya 10.000–15.000 km'de bi
 <tr><td>60.000–120.000 km (ağır bakım)</td><td>Triger seti, uzun ömürlü buji, aşınmış disk ve balata</td><td>Su pompası, debriyaj, şanzıman yağı, burçlar</td></tr>
 </tbody></table></div>
 
-<p>Bosch, polen filtresinin yılda bir veya 15.000 km'de bir değişmesini öneriyor. Antalya'da klima yılın büyük bölümünde çalıştığı için bu kalemi atlamamak gerekir. Kirli filtre hem hava akışını azaltır hem kokuya yol açar.</p>
+<p>Bosch, polen filtresinin yılda bir veya 15.000 km'de bir değişmesini öneriyor. Antalya'da klima yılın büyük bölümünde çalıştığı için bu kalemi atlamamak gerekir. Kirli filtre hem hava akışını azaltır hem kokuya yol açar; ayrıntılar <a href="/blog/polen-filtresi-klima-kokusu/">polen filtresi rehberimizde</a>.</p>
 
 <h2 id="10-bin-bakimi">10 bin bakımında neler yapılır?</h2>
 
