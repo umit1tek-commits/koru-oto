@@ -52,7 +52,6 @@
     document.querySelectorAll('.sm__langs [data-lang]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.lang === lang)); });
     var bg = document.getElementById('burger');
     if (bg) bg.setAttribute('aria-label', T(bg.getAttribute('aria-expanded') === 'true' ? 'Menüyü kapat' : 'Menüyü aç'));
-    try { localStorage.setItem('koru-lang', lang); } catch (e) {}
   }
 
   // Dil seçici (açılır menü)
@@ -65,18 +64,15 @@
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setLangMenu(false); });
   }
   document.querySelectorAll('[data-lang]').forEach(function (b) {
-    b.addEventListener('click', function () { applyLang(b.dataset.lang); if (langBox) setLangMenu(false); });
+    b.addEventListener('click', function () { applyLang(b.dataset.lang); try { localStorage.setItem('koru-dil', lang); } catch (e) {} if (langBox) setLangMenu(false); });
   });
 
-  // Başlangıç dili: ?lang= > kayıtlı seçim > tarayıcı dili > Türkçe
+  // Başlangıç dili: ?lang= > ziyaretçinin menüden seçtiği dil > Türkçe.
+  // Tarayıcı diline bakılmaz: Googlebot İngilizce gelir ve sayfa Google'da İngilizce görünür.
   var initial = null;
   try { initial = new URLSearchParams(location.search).get('lang'); } catch (e) {}
-  if (!initial) { try { initial = localStorage.getItem('koru-lang'); } catch (e) {} }
-  if (!initial) {
-    var nav0 = (navigator.language || 'tr').slice(0, 2).toLowerCase();
-    initial = LANGS.indexOf(nav0) > -1 ? nav0 : 'tr';
-  }
-  applyLang(initial);
+  if (!initial) { try { initial = localStorage.getItem('koru-dil'); } catch (e) {} }
+  applyLang(initial || 'tr');
 
   // Mobile menu (React Bits · StaggeredMenu, vanilla port)
   var burger = document.getElementById('burger');
