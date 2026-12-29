@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-oto-servis',
   date: '2026-12-14',
-  modified: '2026-12-23',
+  modified: '2026-12-29',
   tag: 'Servis Rehberi',
   title: "Antalya Oto Servis Rehberi: Kepez'de Doğru Araç Servisi Nasıl Seçilir?",
   metaTitle: 'Antalya Oto Servis Rehberi: Doğru Araç Servisi Seçimi',
@@ -83,7 +83,7 @@ Antalya'da iyi bir oto servis; yapacağı işlemi ve fiyatı <strong>işe başla
 <li>Kayışlar ve hortumlarda çatlak, gevşeme veya kaçak</li>
 </ul>
 
-<p>Daha kapsamlı "ağır bakım" ise genellikle 60.000–120.000 km aralığında gündeme gelir ve <a href="/blog/antalya-triger-degisimi/">triger seti</a>, <a href="/blog/antalya-baski-balata/">debriyaj ve baskı balata</a> gibi kritik parçaları kapsayabilir. Bu aralığı da yine üretici belirler. Kilometreye göre bakım tablosu, buji ve antifriz süreleri için <a href="/blog/antalya-periyodik-bakim/">Antalya periyodik bakım rehberimize</a> bakın.</p>
+<p>Daha kapsamlı "ağır bakım" ise genellikle 60.000–120.000 km aralığında gündeme gelir ve <a href="/blog/antalya-triger-degisimi/">triger seti</a>, <a href="/blog/antalya-baski-balata/">debriyaj ve baskı balata</a> gibi kritik parçaları kapsayabilir. Bu aralığı da yine üretici belirler; örnek liste <a href="/blog/agir-bakim-60-90-120-bin/">ağır bakım rehberimizde</a>. Kilometreye göre bakım tablosu, buji ve antifriz süreleri için <a href="/blog/antalya-periyodik-bakim/">Antalya periyodik bakım rehberimize</a> bakın.</p>
 
 <h2 id="antalya-iklimi">Antalya iklimi aracınızı nasıl etkiler?</h2>
 

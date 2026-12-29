@@ -1,7 +1,7 @@
 export default {
   slug: 'lastik-basinci-kac-bar-olmali',
   date: '2026-12-25',
-  modified: '2026-12-27',
+  modified: '2026-12-29',
   tag: 'Lastik',
   title: 'Lastik Basıncı Kaç Bar Olmalı, Basınç Lambası Neden Yanar?',
   metaTitle: 'Lastik Basıncı Kaç Bar Olmalı? Lamba Neden Yanar',
@@ -102,6 +102,8 @@ Lastik basıncı, <strong>aracınızın etiketinde yazan bar değerinde</strong>
 <p>Araç normal gidiyor ve lastikler gözle dolgun görünüyorsa düşük hızla en yakın hava noktasına kadar gidebilirsiniz. Araç bir yana çekiyor, direksiyon ağırlaşıyor veya ritmik bir ses geliyorsa durun. Havası inmiş lastikle birkaç yüz metre gitmek bile yanağı içeriden ezer ve onarılabilecek bir patlağı lastik değişimine çevirebilir. Durduğunuz yer güvenli değilse, janta zarar verme pahasına da olsa yavaşça güvenli bir noktaya ilerleyin.</p>
 
 <h2 id="havasi-iniyor">Lastik havası sürekli iniyor, neden?</h2>
+
+<p>Kaçak delikten geliyorsa onarım yöntemleri için <a href="/blog/patlak-lastik-tamiri-mantar-yama/">patlak lastik tamiri rehberimize</a> bakın.</p>
 
 <p>Her lastik zamanla az miktarda hava kaybeder. Tek bir lastik diğerlerinden hızlı iniyorsa şu dört noktaya bakılır:</p>
 

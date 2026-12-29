@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-periyodik-bakim',
   date: '2026-12-23',
-  modified: '2026-12-28',
+  modified: '2026-12-29',
   tag: 'Periyodik Bakım',
   title: "Antalya'da Periyodik Bakım: Kaç Ayda Bir Yapılır, Hangi Km'de Ne Değişir?",
   metaTitle: "Antalya Periyodik Bakım: Ne Zaman, Ne Değişir?",
@@ -96,7 +96,7 @@ Periyodik bakım çoğu araçta <strong>yılda bir veya 10.000–15.000 km'de bi
 <tr><td>Ertelenirse</td><td>Aşınma yavaş yavaş artar</td><td>Triger koparsa motor ağır hasar görebilir</td></tr>
 </tbody></table></div>
 
-<p>Bu bakımın en önemli kalemi trigerdir. Kayış belirti vermeden kopabilir ve birçok motorda supapların pistona çarpmasına yol açar. Kilometre ve yıl sınırlarını <a href="/blog/antalya-triger-degisimi/">triger değişimi rehberimizde</a> anlattık. Kavrama kaçırıyorsa <a href="/blog/antalya-baski-balata/">baskı balata</a> kontrolü de aynı döneme alınabilir.</p>
+<p>Bu bakımın en önemli kalemi trigerdir. Kayış belirti vermeden kopabilir ve birçok motorda supapların pistona çarpmasına yol açar. Kilometre ve yıl sınırlarını <a href="/blog/antalya-triger-degisimi/">triger değişimi rehberimizde</a> anlattık. Kavrama kaçırıyorsa <a href="/blog/antalya-baski-balata/">baskı balata</a> kontrolü de aynı döneme alınabilir. Kilometreye göre ayrıntılı liste: <a href="/blog/agir-bakim-60-90-120-bin/">60, 90 ve 120 bin bakımında neler yapılır</a>.</p>
 
 <h3>İkinci el araç aldıysanız</h3>
 <p>Bakım geçmişini belgeyle doğrulayamıyorsanız, yapılmamış kabul edin. Önce yağ ve filtreleri yenileyin, sonra triger setinin yaşını araştırın. "Yakın zamanda değişti" sözü, faturası yoksa bir bilgi değildir.</p>

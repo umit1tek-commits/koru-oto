@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-triger-degisimi',
   date: '2026-12-16',
-  modified: '2026-12-24',
+  modified: '2026-12-29',
   tag: 'Triger Rehberi',
   title: "Antalya Triger Değişimi Rehberi: Ne Zaman Değişir, Koparsa Ne Olur?",
   metaTitle: "Antalya Triger Değişimi: Kaç Km'de Yapılır?",
@@ -66,7 +66,7 @@ Triger kayışı genel olarak <strong>60.000–120.000 km veya 4–6 yıl</stron
 <p>Kayışın ana malzemesi kauçuktur ve kauçuk kullanılmasa da yaşlanır. Yılda 7.000 km yapan bir araç, altı yılda yalnızca 42.000 km'ye ulaşır; yine de kayış süresini doldurmuş olabilir. Az kullanılan araçlarda en sık yapılan hata budur. Motor bölmesindeki yüksek sıcaklık da yaşlanmayı hızlandırır.</p>
 
 <h3>İkinci el araçta triger bilgisi yoksa</h3>
-<p>"Trigeri yeni değişti" sözü tek başına yeterli değildir. Faturada tarih, kilometre ve değişen parçalar yazmalıdır. Belge yoksa iki seçenek vardır: Kapağı açtırıp kayışın durumuna baktırmak ya da değişimi baştan yaptırmak. Gözle kontrol, kayışın iç yapısını göstermediği için kesin sonuç vermez; emin olmanın yolu değişimdir.</p>
+<p>"Trigeri yeni değişti" sözü tek başına yeterli değildir. Faturada tarih, kilometre ve değişen parçalar yazmalıdır. Belge yoksa iki seçenek vardır: Kapağı açtırıp kayışın durumuna baktırmak ya da değişimi baştan yaptırmak. Gözle kontrol, kayışın iç yapısını göstermediği için kesin sonuç vermez; emin olmanın yolu değişimdir. Aynı dönemde gelen diğer kalemler için <a href="/blog/agir-bakim-60-90-120-bin/">ağır bakım listesine</a> bakın.</p>
 
 <h3>Bir sonraki değişimi nasıl takip edersiniz?</h3>
 <p>Değişimden sonra motor bölmesine veya kapı içine tarih ve kilometre yazılı bir etiket yapıştırılmasını isteyin. Aynı bilgiyi telefonunuza da not edin ve sınırdan birkaç bin kilometre öncesine hatırlatma kurun. Aracı satarken bu kayıt ve fatura, alıcının en çok sorduğu sorulardan birini cevaplar.</p>

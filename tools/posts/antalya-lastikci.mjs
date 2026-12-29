@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-lastikci',
   date: '2026-12-15',
-  modified: '2026-12-27',
+  modified: '2026-12-29',
   tag: 'Lastik Rehberi',
   title: "Antalya Lastikçi Rehberi: Kepez'de Lastik Değişimi, Tamiri ve Doğru Lastik Seçimi",
   metaTitle: "Antalya Lastikçi Rehberi: Kepez'de Lastik Seçimi",
@@ -73,7 +73,7 @@ export default {
 
 <h3>Fitil mi, mantar yama mı?</h3>
 <p>Fitil, deliği dışarıdan dolduran hızlı bir yöntemdir. Continental'e göre fitil, profesyonel ve kalıcı onarımın yerine geçmez. Daha doğru yöntem, deliği dolduran ve lastiğin iç yüzeyini kapatan birleşik onarımdır; sanayide buna genellikle mantar yama denir. Bu yöntemde lastik jantından sökülür, böylece iç hasar da görülür.</p>
-<p>Lastikçinize şu soruyu sorun: <em>"Lastiği söküp içine bakacak mısınız?"</em> Cevap, yapılacak işin kalitesi hakkında çok şey söyler.</p>
+<p>Lastikçinize şu soruyu sorun: <em>"Lastiği söküp içine bakacak mısınız?"</em> Cevap, yapılacak işin kalitesi hakkında çok şey söyler. Yöntemlerin farkı ve 6 mm sınırı <a href="/blog/patlak-lastik-tamiri-mantar-yama/">patlak lastik tamiri rehberimizde</a>.</p>
 
 <h3>Lastiğiniz yolda patlarsa</h3>
 <ol>
