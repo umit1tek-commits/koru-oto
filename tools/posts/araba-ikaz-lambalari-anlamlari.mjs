@@ -1,6 +1,7 @@
 export default {
   slug: 'araba-ikaz-lambalari-anlamlari',
   date: '2026-12-25',
+  modified: '2026-12-30',
   tag: 'Arıza Rehberi',
   title: 'Araba İkaz Lambaları ve Anlamları: Hangisinde Durmalısınız?',
   metaTitle: 'Araba İkaz Lambaları ve Anlamları: Ne Yapmalı?',
@@ -56,7 +57,7 @@ export default {
 <p>Önce el freninin tam indiğinden emin olun. İnmişse fren hidroliği azalmış veya devrede bir sorun oluşmuş olabilir. Pedal yumuşak ya da derine iniyorsa aracı hareket ettirmeyin. Volvo, fren ve ABS lambalarının birlikte yanmasının sert frenlemede arka tarafın kayma riskini artırdığını belirtiyor.</p>
 
 <h3>Şarj lambası</h3>
-<p>Elektrik üreten sistem çalışmıyordur. Kayış kopmuşsa aynı kayışla dönen devirdaim ve direksiyon desteği de devre dışı kalabilir. Direksiyon ağırlaştıysa veya ibre yükseliyorsa hemen durun.</p>
+<p>Elektrik üreten sistem çalışmıyordur. Kayış kopmuşsa aynı kayışla dönen devirdaim ve direksiyon desteği de devre dışı kalabilir. Direksiyon ağırlaştıysa veya ibre yükseliyorsa hemen durun; öteki nedenler <a href="/blog/direksiyon-neden-sertlesir-bosluk-ses/">direksiyon neden sertleşir</a> yazısında.</p>
 
 <h3>Hava yastığı lambası</h3>
 <p>Kontak açıldıktan sonra sönmüyorsa hava yastığı kazada açılmayabilir. Araç yürür, fakat koruma güvencesi yoktur. Bu sistemde evde deneme yapmayın; konuda uzman bir servise gidin.</p>

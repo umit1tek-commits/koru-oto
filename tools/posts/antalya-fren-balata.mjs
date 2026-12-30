@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-fren-balata',
   date: '2026-12-17',
-  modified: '2026-12-27',
+  modified: '2026-12-30',
   tag: 'Fren Rehberi',
   title: 'Antalya Fren Balata Değişimi: Bittiği Nasıl Anlaşılır, Kaç Km Gider?',
   metaTitle: 'Antalya Fren Balata Değişimi: Ne Zaman?',
@@ -48,7 +48,7 @@ Frende <strong>ince metalik gıcırtı</strong> duyuyorsanız veya balata kalın
 </tbody></table></div>
 
 <h3>Her fren sesi balata bitti demek mi?</h3>
-<p>Hayır. Gece yağmur yağdıysa veya araç yıkandıysa disk yüzeyinde ince bir pas tabakası oluşur. İlk birkaç frende duyulan hışırtı bu yüzdendir ve kısa sürede geçer. Araya giren küçük bir taş da geçici ses yapabilir. Ses her frende tekrarlıyorsa ya da günden güne artıyorsa kontrol ettirin.</p>
+<p>Hayır. Gece yağmur yağdıysa veya araç yıkandıysa disk yüzeyinde ince bir pas tabakası oluşur. İlk birkaç frende duyulan hışırtı bu yüzdendir ve kısa sürede geçer. Araya giren küçük bir taş da geçici ses yapabilir. Ses her frende tekrarlıyorsa ya da günden güne artıyorsa kontrol ettirin. Seslerin ve pedal hissinin ayrıntılı tablosu: <a href="/blog/fren-pedali-yumusak-sert-fren-sesi/">fren pedalı neden yumuşar veya sertleşir</a>.</p>
 
 <h3>Balata kalınlığına kendiniz bakabilir misiniz?</h3>
 <p>Birçok araçta jant kolları arasından balatanın kenarı görünür. El feneriyle metal plakanın üzerindeki sürtünme malzemesine bakın. Brembo'ya göre yeni bir balata yaklaşık <strong>10–12 mm</strong> kalınlığındadır, <strong>3 mm</strong> altında ise değişim zamanı gelmiştir. Dışarıdan yalnızca dıştaki balatayı görürsünüz. İçteki balata daha fazla aşınmış olabilir, bu nedenle kesin ölçüm tekerlek sökülerek yapılır.</p>

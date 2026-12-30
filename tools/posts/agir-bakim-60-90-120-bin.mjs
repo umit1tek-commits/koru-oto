@@ -1,6 +1,7 @@
 export default {
   slug: 'agir-bakim-60-90-120-bin',
   date: '2026-12-29',
+  modified: '2026-12-30',
   tag: 'Bakım Rehberi',
   title: 'Ağır Bakım: 60, 90, 100 ve 120 Bin Bakımında Neler Yapılır?',
   metaTitle: 'Ağır Bakım: 60, 90, 120 Bin Bakımında Ne Değişir',
@@ -67,7 +68,7 @@ Ağır bakım, yağ ve filtreye ek olarak <strong>uzun ömürlü parçaların</s
 <p>Balata ve disk kilometreye göre değil, ölçülen kalınlığa göre değişir. Hidrolik ise havadan nem çektiği için zamana bağlıdır; Araclo iki yılda bir yenilenmesini öneriyor. Serviste size iki rakam söylenmelidir: ölçülen kalınlık ve en az olması gereken kalınlık. Karar ölçütlerini <a href="/blog/antalya-fren-balata/">fren balata rehberimizde</a> bulabilirsiniz.</p>
 
 <h3>Filtreler</h3>
-<p>Ağır bakımda dört filtre birlikte gündeme gelir: yağ, hava, polen ve yakıt. Bosch, polen filtresi için yılda bir veya 15.000 km öneriyor; yani bu parça ağır bakımı beklemez. Dizelde yakıt filtresi daha önemlidir, çünkü tıkanan veya su toplayan filtre enjektörlere zarar verebilir. Teklifte yalnızca "filtre seti" yazıyorsa içinde hangilerinin bulunduğunu sorun.</p>
+<p>Ağır bakımda dört filtre birlikte gündeme gelir: yağ, hava, polen ve yakıt. Bosch, polen filtresi için yılda bir veya 15.000 km öneriyor; yani bu parça ağır bakımı beklemez. Dizelde yakıt filtresi daha önemlidir, çünkü tıkanan veya su toplayan filtre enjektörlere zarar verebilir. Yağın sınıfını <a href="/blog/motor-yagi-secimi-5w30-5w40/">motor yağı seçimi rehberine</a> göre kontrol edin. Teklifte yalnızca "filtre seti" yazıyorsa içinde hangilerinin bulunduğunu sorun.</p>
 
 <h3>Buji</h3>
 <p>Klasik buji 30 bin kilometre civarında, platin ve iridyum buji 60–100 bin kilometrede değişir. Dizel motorda ateşleme bujisi yoktur, kızdırma bujisi kontrol edilir. LPG'li araçta buji ve LPG filtreleri daha yakından izlenmelidir.</p>

@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-yag-degisimi',
   date: '2026-12-16',
-  modified: '2026-12-28',
+  modified: '2026-12-30',
   tag: 'Yağ Değişimi Rehberi',
   title: "Antalya Yağ Değişimi Rehberi: Kaç Km'de Yapılır, Hangi Yağ Seçilir?",
   metaTitle: 'Antalya Yağ Değişimi: Ne Zaman, Hangi Yağ?',
@@ -73,7 +73,7 @@ export default {
 <p>Raftaki onlarca yağ arasında seçim yapmak zor görünür. Aslında bakılacak üç bilgi vardır ve üçü de aracınızın kılavuzunda yazar.</p>
 
 <h3>1. Viskozite: 5W-30 ne demek?</h3>
-<p>Baştaki sayı ve W harfi, yağın soğuktaki akışkanlığını anlatır; sayı küçüldükçe yağ soğuk motorda daha kolay akar. Sondaki sayı, motor çalışma sıcaklığındayken yağın kalınlığını gösterir. 5W-30 ile 5W-40 soğukta benzer davranır, ama sıcakta 5W-40 daha kalın kalır.</p>
+<p>Baştaki sayı ve W harfi, yağın soğuktaki akışkanlığını anlatır; sayı küçüldükçe yağ soğuk motorda daha kolay akar. Sondaki sayı, motor çalışma sıcaklığındayken yağın kalınlığını gösterir. 5W-30 ile 5W-40 soğukta benzer davranır, ama sıcakta 5W-40 daha kalın kalır. Karşılaştırma tablosu ve karar sırası için <a href="/blog/motor-yagi-secimi-5w30-5w40/">5W30 mu 5W40 mı yazımıza</a> bakın.</p>
 <p>"Antalya sıcak, daha kalın yağ koyalım" düşüncesi yaygındır, ama doğru değildir. Motorun içindeki boşluklar belirli bir kalınlığa göre tasarlanmıştır. Kılavuzda birden fazla viskoziteye izin veriliyorsa iklime göre seçim yapılabilir; izin verilmiyorsa yazan değere uyulmalıdır.</p>
 
 <h3>2. ACEA ve API sınıfı</h3>

@@ -1,6 +1,7 @@
 export default {
   slug: 'antalya-on-takim',
   date: '2026-12-22',
+  modified: '2026-12-30',
   tag: 'Ön Takım Rehberi',
   title: 'Antalya Ön Takım Tamiri: Rotil, Rot Başı, Salıncak ve Z Rot Arızaları',
   metaTitle: 'Antalya Ön Takım ve Ön Düzen: Arıza Belirtileri',
@@ -55,7 +56,7 @@ Kasiste vurma sesi, direksiyonda boşluk, aracın çekmesi ve lastiğin tek kena
 <p>Rotil ağır yük taşıyan bir parçadır. Tamamen ayrılırsa tekerlek yana yatar ve araç yönlendirilemez. Bu yüzden boşluk tespit edilen rotil "biraz daha idare eder" diye bırakılmaz.</p>
 
 <h2 id="rot-basi">Rot başı arızası belirtileri</h2>
-<p>Rot başı, direksiyon kutusundan gelen kolun tekerlek tarafındaki ucudur. Yıprandığında direksiyonu çevirdiğiniz an ile tekerleğin dönmesi arasında küçük bir gecikme oluşur. Direksiyonu düz yolda sürekli düzeltmek zorunda kalıyorsanız rot başı kontrol edilmelidir.</p>
+<p>Rot başı, direksiyon kutusundan gelen kolun tekerlek tarafındaki ucudur. Yıprandığında direksiyonu çevirdiğiniz an ile tekerleğin dönmesi arasında küçük bir gecikme oluşur. Direksiyonu düz yolda sürekli düzeltmek zorunda kalıyorsanız rot başı kontrol edilmelidir. Sertleşme, boşluk ve ses şikâyetlerini <a href="/blog/direksiyon-neden-sertlesir-bosluk-ses/">direksiyon rehberimizde</a> ayrı ayrı ele aldık.</p>
 
 <h3>Rot başı mı, rot ayarı mı?</h3>
 <p>Rot başı parçadır, <a href="/blog/antalya-rot-balans/">rot ayarı</a> ise tekerlek açısının ölçülüp düzeltilmesidir. Boşluklu bir rot başıyla yapılan ayar tutmaz; araç ilk çukurda eski haline döner. Doğru sıra önce boşluk kontrolü, sonra parça değişimi, en son ayardır.</p>

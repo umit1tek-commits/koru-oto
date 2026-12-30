@@ -1,7 +1,7 @@
 export default {
   slug: 'uzun-yol-oncesi-arac-kontrolu',
   date: '2026-12-24',
-  modified: '2026-12-29',
+  modified: '2026-12-30',
   tag: 'Yol Hazırlığı',
   title: 'Uzun Yol Öncesi Araç Kontrolü: Yola Çıkmadan Araçta Nelere Bakılır?',
   metaTitle: 'Uzun Yol Öncesi Araç Kontrolü: Nelere Bakılır?',
@@ -154,6 +154,8 @@ Uzun yoldan <strong>en az bir hafta önce</strong> lastikleri, frenleri, ön tak
 <p>Yola çıkmadan en az bir hafta önce servis hattımızı arayın: <a href="tel:+905383586636">0538 358 66 36</a>. Lastik için <a href="https://wa.me/905050280770" target="_blank" rel="noopener">WhatsApp'tan</a> ebat fotoğrafı gönderebilirsiniz. Adresimiz Yeşil Antalya Sanayi Sitesi 3189 Sokak 1. Blok No:17, Kepez / Antalya; Hazar Petrol'ün arkası. Pazartesi–Cumartesi 08:00–18:00 arası açığız, pazar günü kapalıyız. <a href="https://maps.app.goo.gl/rGv5ADNHbNZxJqmFA" target="_blank" rel="noopener">Yol tarifi alın</a>.</p>
 
 <p>Yolda lastik patlarsa stepne, köpük ve fitilden hangisini kullanacağınızı <a href="/blog/patlak-lastik-tamiri-mantar-yama/">patlak lastik tamiri</a> yazımızda anlattık.</p>
+
+<p>Yola çıkmadan önce fren pedalında bir değişiklik hissettiyseniz <a href="/blog/fren-pedali-yumusak-sert-fren-sesi/">fren pedalı ve fren sesi rehberine</a> bakın.</p>
 
 <h2 id="ozet">Özet: yola çıkmadan son kontrol</h2>
 <ul>
