@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-muayene-oncesi-kontrol',
   date: '2026-12-22',
-  modified: '2026-12-25',
+  modified: '2026-12-31',
   tag: 'Muayene Rehberi',
   title: 'Araç Muayene Öncesi Kontrol: Antalya İçin Hazırlık Rehberi',
   metaTitle: 'Araç Muayene Öncesi Kontrol Listesi: Antalya',
@@ -72,7 +72,7 @@ Muayeneden önce en çok <strong>frenleri, lambaları, lastikleri ve ön takım�
 <ul>
 <li>Dişin aşınma sınırına inmesi</li>
 <li>Lastiğin telleri görünecek kadar hasar alması</li>
-<li>Aynı aksta farklı tipte lastik kullanılması</li>
+<li>Aynı aksta farklı tipte lastik kullanılması (ayrıntı: <a href="/blog/yeni-lastik-one-mi-arkaya-mi/">farklı desenli lastikler</a>)</li>
 <li>Araca uygun olmayan ebat veya lastiğin gövdeye sürtmesi</li>
 <li>Gevşek veya hasarlı bijon</li>
 </ul>

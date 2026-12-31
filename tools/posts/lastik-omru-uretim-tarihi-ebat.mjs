@@ -1,7 +1,7 @@
 export default {
   slug: 'lastik-omru-uretim-tarihi-ebat',
   date: '2026-12-23',
-  modified: '2026-12-28',
+  modified: '2026-12-31',
   tag: 'Lastik Bilgisi',
   title: 'Lastik Ömrü Kaç Yıl? Üretim Tarihi ve Lastik Ebadı Nasıl Okunur?',
   metaTitle: 'Lastik Ömrü Kaç Yıl? Üretim Tarihi ve Ebat',
@@ -129,6 +129,8 @@ Binek lastiği ortalama <strong>4–6 yıl veya 40.000–65.000 km</strong> kull
 <li><strong>Outside / Inside:</strong> Lastiğin hangi yüzünün dışarı bakacağı</li>
 <li><strong>Rotation ve ok:</strong> İleri dönüş yönü</li>
 </ul>
+
+<p>Satış etiketindeki harfler (yakıt, ıslak zemin, gürültü) yanakta yazmaz; onları <a href="/blog/lastik-etiketi-nasil-okunur/">lastik etiketi nasıl okunur</a> rehberinde anlattık.</p>
 
 <h2 id="farkli-ebat">Farklı ebat lastik takılır mı?</h2>
 

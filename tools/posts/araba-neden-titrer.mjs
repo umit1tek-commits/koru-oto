@@ -1,6 +1,7 @@
 export default {
   slug: 'araba-neden-titrer',
   date: '2026-12-27',
+  modified: '2026-12-31',
   tag: 'Arıza Rehberi',
   title: 'Araba Neden Titrer? Hızda, Frende, Kalkışta ve Rölantide',
   metaTitle: 'Araba Neden Titrer? Hızda, Frende, Rölantide',
@@ -142,6 +143,8 @@ Araba <strong>belirli bir hızda</strong> titriyorsa önce balans ve jant, <stro
 <p>Koru Oto'da balans, jant doğrultma, rot ayarı, lastik, fren diski ve balata, ön takım ve debriyaj kontrolleri aynı yerde yapılır. Önce titremenin ne zaman geldiğini sorar, gerekiyorsa sizinle kısa bir yol testi yaparız. Aks, takoz veya ateşleme kaynaklı bir sorunda yapılacak işi telefonda önceden netleştirelim.</p>
 
 <p>Servis hattımız: <a href="tel:+905383586636">0538 358 66 36</a>. Titremenin videosunu <a href="https://wa.me/905050280770" target="_blank" rel="noopener">WhatsApp'tan</a> gönderebilirsiniz; videoyu sürücü değil, yolcu çeksin. Adresimiz Yeşil Antalya Sanayi Sitesi 3189 Sokak 1. Blok No:17, Kepez / Antalya; Hazar Petrol'ün arkası. Pazartesi–Cumartesi 08:00–18:00 arası açığız, pazar günü kapalıyız. <a href="https://maps.app.goo.gl/rGv5ADNHbNZxJqmFA" target="_blank" rel="noopener">Yol tarifi alın</a>.</p>
+
+<p>Titreme yalnızca klima açılınca başlıyorsa <a href="/blog/klima-acinca-cekis-dusmesi-su-damlamasi/">klima açınca titreme ve stop etme</a> rehberi daha doğru adrestir.</p>
 
 <h2 id="ozet">Özet: titremeyi anına göre ayırın</h2>
 <ul>

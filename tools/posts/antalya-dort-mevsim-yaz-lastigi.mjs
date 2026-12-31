@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-dort-mevsim-yaz-lastigi',
   date: '2026-12-23',
-  modified: '2026-12-28',
+  modified: '2026-12-31',
   tag: 'Lastik Seçimi',
   title: "Antalya'da Dört Mevsim Lastik mi, Yaz Lastiği mi? Kullanımınıza Göre Seçim",
   metaTitle: "Antalya'da 4 Mevsim mi, Yaz Lastiği mi?",
@@ -133,7 +133,7 @@ Aracınız yılın tamamında <strong>yalnızca sahilde</strong> kullanılıyors
 <ul>
 <li><strong>Kar tanesi işareti (3PMSF):</strong> Lastiğin karda test edildiğini gösterir. Yalnızca M+S yazan modellerde böyle bir test güvencesi yoktur.</li>
 <li><strong>Yük ve hız endeksi:</strong> Aracınızın kılavuzundaki değerin altına inmeyin. Ağır bataryalı araçlar için <a href="/blog/elektrikli-arac-lastigi/">elektrikli araç lastiği</a> yazımıza bakın.</li>
-<li><strong>AB etiketi:</strong> Islak zemin sınıfını karşılaştırın. Antalya'nın yağmurunda en çok işinize yarayacak bilgi budur.</li>
+<li><strong>AB etiketi:</strong> Islak zemin sınıfını karşılaştırın. Antalya'nın yağmurunda en çok işinize yarayacak bilgi budur. Harflerin metre ve litre karşılığı <a href="/blog/lastik-etiketi-nasil-okunur/">lastik etiketi rehberinde</a>.</li>
 <li><strong>Dönüş yönü:</strong> Bazı dört mevsim lastikler tek yönlüdür. Yanağındaki ok, ileri dönüş yönünü göstermelidir.</li>
 <li><strong>Dört adet:</strong> Ön ve arkaya farklı tip lastik takmayın. Araç frende ve virajda dengesini kaybedebilir.</li>
 </ul>

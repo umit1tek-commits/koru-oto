@@ -1,6 +1,7 @@
 export default {
   slug: 'patlak-lastik-tamiri-mantar-yama',
   date: '2026-12-29',
+  modified: '2026-12-31',
   tag: 'Lastik Tamiri',
   title: 'Patlak Lastik Tamiri: Fitil mi, Mantar Yama mı, Değişim mi?',
   metaTitle: 'Patlak Lastik Tamiri: Fitil mi, Mantar Yama mı?',
@@ -131,7 +132,7 @@ Sırt bölgesindeki, <strong>çapı 6 mm'yi geçmeyen</strong> delik çoğunlukl
 
 <h2 id="tek-lastik">Onarılmıyorsa tek lastik mi değişir?</h2>
 
-<p>Diğer üç lastik yeniyse tek lastik değişebilir; aynı ebat, marka ve model seçilir. Diğerleri yarı yarıya aşınmışsa aynı akstaki iki lastiği birlikte yenilemek daha dengelidir. Dört çeker araçlarda üretici, lastikler arasındaki diş farkı için sınır koyabilir. Kararı vermeden önce kılavuza bakılmalıdır.</p>
+<p>Diğer üç lastik yeniyse tek lastik değişebilir; aynı ebat, marka ve model seçilir. Diğerleri yarı yarıya aşınmışsa aynı akstaki iki lastiği birlikte yenilemek daha dengelidir. Dört çeker araçlarda üretici, lastikler arasındaki diş farkı için sınır koyabilir. Kararı vermeden önce kılavuza bakılmalıdır. Ayrıntılı karar tablosu <a href="/blog/yeni-lastik-one-mi-arkaya-mi/">tek lastik değişimi</a> yazısında.</p>
 
 <h3>Onarılmış lastikle uzun yola çıkılır mı?</h3>
 <p>Kurallara uygun, içten yapılmış bir onarım günlük kullanım içindir ve lastik hizmetine devam eder. Yine de uzun yoldan önce birkaç gün şehir içinde kullanıp basıncın düşmediğini görmek akıllıcadır. Yalnızca fitil takılmış lastikle otoyola çıkmayın. Hız sınıfı yüksek lastiklerde üreticinin onarım sonrası için ayrı bir kısıtı olabilir; Continental ve Michelin de kararın lastiği inceleyen uzmana bırakılmasını öneriyor.</p>

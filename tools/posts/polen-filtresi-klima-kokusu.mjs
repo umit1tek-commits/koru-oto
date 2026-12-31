@@ -1,6 +1,7 @@
 export default {
   slug: 'polen-filtresi-klima-kokusu',
   date: '2026-12-28',
+  modified: '2026-12-31',
   tag: 'Klima Rehberi',
   title: 'Polen Filtresi Ne Zaman Değişir, Araba Klimasındaki Koku Neden Olur?',
   metaTitle: 'Polen Filtresi Ne Zaman Değişir? Klima Kokusu',
@@ -96,7 +97,7 @@ Polen filtresi <strong>yılda bir veya 15.000 km'de bir</strong> değiştirilir;
 <li><strong>Yıkama:</strong> Ön cam altına yakından tutulan basınçlı su filtreye ulaşabilir.</li>
 </ol>
 
-<p>Ağaç altında park ediyorsanız ön cam altındaki yaprakları ayda bir elle toplayın. Beş dakikalık bu iş, ıslak filtrenin en sık nedenini ortadan kaldırır.</p>
+<p>Ağaç altında park ediyorsanız ön cam altındaki yaprakları ayda bir elle toplayın. Beş dakikalık bu iş, ıslak filtrenin en sık nedenini ortadan kaldırır. Su yolcu paspasına kadar indiyse <a href="/blog/klima-acinca-cekis-dusmesi-su-damlamasi/">klima içeriye su akıtıyor</a> bölümünü okuyun.</p>
 
 <h2 id="hangi">Karbonlu mu, standart mı?</h2>
 

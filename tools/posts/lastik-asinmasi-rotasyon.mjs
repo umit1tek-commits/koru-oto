@@ -1,7 +1,7 @@
 export default {
   slug: 'lastik-asinmasi-rotasyon',
   date: '2026-12-27',
-  modified: '2026-12-28',
+  modified: '2026-12-31',
   tag: 'Lastik',
   title: 'Lastik Neden İçten veya Dıştan Aşınır, Rotasyon Ne Zaman Yapılır?',
   metaTitle: 'Lastik Neden İçten Aşınır? Rotasyon Kaç Km?',
@@ -128,7 +128,7 @@ Lastiğin <strong>tek kenarı</strong> aşınıyorsa rot ayarı veya ön takım,
 
 <p>Rotasyon farkı dengeler, arızayı onarmaz. Rotu bozuk bir araçta iç kenarı yenmiş lastiği arkaya almak, öne geçen sağlam lastiğin de aynı şekilde bitmesine yol açar. Continental'in bülteni de düzensiz aşınmada önce mekanik ayarların kontrol edilmesini, rotasyonun <strong>sonra</strong> yapılmasını istiyor.</p>
 
-<p>Lastiklerden ikisi sınıra gelmiş, ikisi iyi durumdaysa rotasyon için geç kalınmıştır. Bu durumda aynı aksa iki yeni lastik takılır ve dişi derin olan çift arkada kullanılır. Yeni lastiği takmadan önce eskisinin neden bittiğini sormak, ikinci bir takımı erken almaktan ucuzdur.</p>
+<p>Lastiklerden ikisi sınıra gelmiş, ikisi iyi durumdaysa rotasyon için geç kalınmıştır. Bu durumda aynı aksa iki yeni lastik takılır ve dişi derin olan çift arkada kullanılır; nedeni <a href="/blog/yeni-lastik-one-mi-arkaya-mi/">yeni lastik öne mi, arkaya mı</a> yazımızda. Yeni lastiği takmadan önce eskisinin neden bittiğini sormak, ikinci bir takımı erken almaktan ucuzdur.</p>
 
 <h2 id="onlem">Düzensiz aşınmayı önleyen alışkanlıklar</h2>
 <ul>

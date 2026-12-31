@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-oto-klima',
   date: '2026-12-15',
-  modified: '2026-12-28',
+  modified: '2026-12-31',
   tag: 'Klima Rehberi',
   title: "Antalya Oto Klima Rehberi: Gaz Dolumu, Klima Bakımı ve Soğutmama Nedenleri",
   metaTitle: 'Antalya Oto Klima: Gaz Dolumu ve Bakım Rehberi',
@@ -78,7 +78,7 @@ Oto klima gazı yakıt gibi tüketilmez; belirgin şekilde azaldıysa sistemde <
 <li>Kompresör keçesi</li>
 <li>Evaporatör</li>
 </ul>
-<p>Bir yıl içinde ikinci kez dolum gerekiyorsa sorun gaz değil, kaçaktır. Kaçak giderilmeden yapılan her dolum, parayı havaya uçurmak demektir.</p>
+<p>Bir yıl içinde ikinci kez dolum gerekiyorsa sorun gaz değil, kaçaktır. Kaçak giderilmeden yapılan her dolum, parayı havaya uçurmak demektir. Kompresör hiç devreye girmiyorsa veya klima açınca araç çekişten düşüyorsa <a href="/blog/klima-acinca-cekis-dusmesi-su-damlamasi/">klima ve çekiş kaybı</a> yazımıza bakın.</p>
 
 <h2 id="gaz-dolumu">Oto klima gazı dolumu nasıl yapılır?</h2>
 

@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-lastikci',
   date: '2026-12-15',
-  modified: '2026-12-29',
+  modified: '2026-12-31',
   tag: 'Lastik Rehberi',
   title: "Antalya Lastikçi Rehberi: Kepez'de Lastik Değişimi, Tamiri ve Doğru Lastik Seçimi",
   metaTitle: "Antalya Lastikçi Rehberi: Kepez'de Lastik Seçimi",
@@ -114,7 +114,7 @@ export default {
 <p>Piyasanın belirgin şekilde altındaki bir fiyat, her zaman fırsat demek değildir. Lastiğin üretim tarihini, ebadını ve yük endeksini kontrol edin; faturasız satışta garantiden yararlanamayabileceğinizi unutmayın. İkinci el lastikte ise önceki sahibinin lastiği nasıl kullandığını bilemezsiniz: İç yapıdaki hasar dışarıdan görünmeyebilir.</p>
 
 <h3>İki lastik mi, dört lastik mi?</h3>
-<p>Dört lastiği birlikte yenilemek en dengeli çözümdür. Bütçe yalnızca iki lastiğe yetiyorsa aynı akstaki iki lastik birlikte değişmelidir. Dört tekerlekten çekişli araçlarda dişler arasındaki fark aktarma organlarını zorlayabilir; böyle bir araçta önce kullanım kılavuzuna bakın.</p>
+<p>Dört lastiği birlikte yenilemek en dengeli çözümdür. Bütçe yalnızca iki lastiğe yetiyorsa aynı akstaki iki lastik birlikte değişmelidir. Dört tekerlekten çekişli araçlarda dişler arasındaki fark aktarma organlarını zorlayabilir; böyle bir araçta önce kullanım kılavuzuna bakın. İki lastik aldığınızda <a href="/blog/yeni-lastik-one-mi-arkaya-mi/">yeni çiftin öne mi, arkaya mı takılacağını</a> ayrı bir yazıda ele aldık.</p>
 
 <h2 id="lastik-omru">Lastik ömrünü uzatan 5 alışkanlık</h2>
 

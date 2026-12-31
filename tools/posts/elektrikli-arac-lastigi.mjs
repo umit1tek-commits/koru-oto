@@ -1,6 +1,7 @@
 export default {
   slug: 'elektrikli-arac-lastigi',
   date: '2026-12-28',
+  modified: '2026-12-31',
   tag: 'Lastik Seçimi',
   title: 'Elektrikli Araç Lastiği Farklı mı, Normal Lastik Takılır mı?',
   metaTitle: 'Elektrikli Araç Lastiği: Normal Lastik Olur mu?',
@@ -138,6 +139,8 @@ Elektrikli araca <strong>normal lastik takılabilir</strong>; şart, üreticinin
 <p>Koru Oto – LastikPark Extra'da lastik satışı, montaj, balans ve rot ayarı aynı yerde yapılır. Elektrikli aracınız için önce etiketteki yük şartına bakar, sonra uygun seçenekleri konuşuruz. Stok ve montaj uygunluğu modele göre değiştiği için gelmeden önce aramanızı öneririz. Elektrikli sistem ve batarya bakımı bu hizmetin kapsamında değildir.</p>
 
 <p>Lastik hattımız: <a href="tel:+905050280770">0505 028 07 70</a>. Etiketin ve lastik yanağının fotoğrafını <a href="https://wa.me/905050280770" target="_blank" rel="noopener">WhatsApp'tan</a> gönderebilirsiniz. Adresimiz Yeşil Antalya Sanayi Sitesi 3189 Sokak 1. Blok No:17, Kepez / Antalya; Hazar Petrol'ün arkası. Pazartesi–Cumartesi 08:00–18:00 arası açığız, pazar günü kapalıyız. <a href="https://maps.app.goo.gl/rGv5ADNHbNZxJqmFA" target="_blank" rel="noopener">Yol tarifi alın</a>.</p>
+
+<p>A-E harflerinin menzile etkisini <a href="/blog/lastik-etiketi-nasil-okunur/">lastik etiketi yazımızda</a> rakamlarla verdik.</p>
 
 <h2 id="ozet">Özet: elektrikli araca lastik seçerken</h2>
 <ul>
