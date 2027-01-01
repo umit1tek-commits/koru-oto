@@ -1,7 +1,7 @@
 export default {
   slug: 'uzun-yol-oncesi-arac-kontrolu',
   date: '2026-12-24',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   tag: 'Yol Hazırlığı',
   title: 'Uzun Yol Öncesi Araç Kontrolü: Yola Çıkmadan Araçta Nelere Bakılır?',
   metaTitle: 'Uzun Yol Öncesi Araç Kontrolü: Nelere Bakılır?',
@@ -14,13 +14,15 @@ export default {
     [`Uzun yol öncesi yağ değişimi gerekir mi?`, `Bakıma kalan kilometre yolculuğun gidiş dönüş mesafesinden azsa gerekir. 1.500 km yol yapacaksınız ve bakıma 1.000 km kaldıysa değişimi öne alın. Süre dolmadıysa yalnızca seviyeyi kontrol edin ve aynı onaylı yağdan bir litre yanınızda bulundurun.`],
     [`Uzun yolda lastik basıncı kaç olmalı?`, `Tek bir değer yoktur. Sürücü kapısının iç kenarındaki etikette veya kılavuzda normal ve tam yük için ayrı değerler yazar. Dolu bagajla ve yolcuyla çıkıyorsanız tam yük değerini uygulayın. Ölçümü lastik soğukken yapın, aynı akstaki iki lastiği eşitleyin.`],
     [`Uzun yolda kaç saatte bir mola verilmeli?`, `Jandarma Genel Komutanlığı ortalama iki saatte bir en az 15 dakika mola öneriyor. Emniyet Trafik Başkanlığı'nın aktardığına göre her sürücüde 90–120 dakikada bir dikkat azalması görülür. Molayı araç dışında geçirin; uykunuz geldiyse kahveye değil, uykuya zaman ayırın.`],
-    [`Otomobilde bulundurulması zorunlu gereçler nelerdir?`, `İlk yardım çantası, en az 1 kg kuru tozlu yangın söndürücü, iki reflektör, kriko, bijon anahtarı, yedek ampul, pense, tornavida, el feneri, çekme halatı, stepne veya alternatif sistem ve kış koşulları için bir çift patinaj zinciri. Eksikliğin 2026 cezası 1.246 TL'dir.`],
+    [`Otomobilde bulundurulması zorunlu gereçler nelerdir?`, `İlk yardım çantası, en az 1 kg kuru tozlu yangın söndürücü, iki reflektör, kriko, bijon anahtarı, yedek ampul, pense, tornavida, el feneri, çekme halatı, stepne veya alternatif sistem ve kış koşulları için bir çift patinaj zinciri. Eksikliğin 2027 cezası sürücü için 1.278 TL'dir.`],
   ],
   sources: [
     ['Continental Türkiye – Uzun Yolculuklar İçin Lastik Kontrol Listesi', 'https://www.continental-tires.com/tr/tr/tire-knowledge/holiday-journey/'],
     ['Allianz Türkiye – Uzun Yola Çıkmadan Önce 10 Hayati Kontrol', 'https://www.allianz.com.tr/tr_TR/seninle-guzel/uzun-yola-cikmadan-once-10-hayati-kontrol.html'],
     ['Emniyet Genel Müdürlüğü Trafik Başkanlığı – Uykusuz ve Yorgun Araç Kullanımı', 'https://trafik.gov.tr/uykusuz-yorgun-arac-kullanimi'],
     ['Urfanatik – Jandarmadan Araç Sürücülerine Uyarı', 'https://www.urfanatik.com/jandarmadan-arac-suruculerine-kritik-uyari'],
+    ['Karayolları Trafik Kanunu (2918), güncel metin, PDF', 'https://www.mevzuat.gov.tr/mevzuatmetin/1.5.2918.pdf'],
+    ['MuhasebeTR – VUK Genel Tebliği 599: Yeniden Değerleme Oranı %27,83', 'https://www.muhasebetr.com/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7263'],
     ['Alomaliye – Araçlarda Bulundurulması Gereken Ekipmanlar ve Cezalar (Mayıs 2026)', 'https://www.alomaliye.com/2026/05/18/araclarda-bulundurulmasi-gereken-ekipmanlar-ve-trafik-para-cezalari/'],
     ['Milli Gazete – 2027 Araçlarda Yangın Tüpü Kuralı', 'https://www.milligazete.com.tr/2027-araclarda-yangin-tupu-zorunlu-mu-hususi-otomobilde-kac-kg-olmali-muayenede-yoksa-arac-gecer-mi'],
   ],
@@ -113,7 +115,7 @@ Uzun yoldan <strong>en az bir hafta önce</strong> lastikleri, frenleri, ön tak
 <li>Karlı ve buzlu günler için bir çift patinaj zinciri</li>
 </ul>
 
-<p>Eksik gerecin cezası 2026'da <strong>1.246 TL ve 10 ceza puanıdır</strong>. İdari para cezaları yıl başında güncellendiği için 2027'de tutar değişecektir. Zorunlu olmasa da temiz bir bez, içme suyu, şarj kablosu ve güncel sigorta belgelerini de yanınıza alın.</p>
+<p>Eksik gerecin cezası 2027'de sürücü için <strong>1.278 TL ve 10 ceza puanıdır</strong>. Kanundaki 1.000 TL'lik tutar, yıl başında yüzde 27,83 yeniden değerleme oranıyla arttı. Sürücü aracın işleteni değilse, gerekli önlemi almayan işletene de bunun iki katı ceza uygulanır. Zorunlu olmasa da temiz bir bez, içme suyu, şarj kablosu ve güncel sigorta belgelerini de yanınıza alın.</p>
 
 <h2 id="mevsim">Yaz ve kış yolculuğunda fark ne?</h2>
 
