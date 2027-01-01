@@ -1,7 +1,7 @@
 export default {
   slug: 'lastik-omru-uretim-tarihi-ebat',
   date: '2026-12-23',
-  modified: '2026-12-31',
+  modified: '2027-01-01',
   tag: 'Lastik Bilgisi',
   title: 'Lastik Ömrü Kaç Yıl? Üretim Tarihi ve Lastik Ebadı Nasıl Okunur?',
   metaTitle: 'Lastik Ömrü Kaç Yıl? Üretim Tarihi ve Ebat',
@@ -107,6 +107,8 @@ Binek lastiği ortalama <strong>4–6 yıl veya 40.000–65.000 km</strong> kull
 <tr><td>95</td><td>690 kg</td></tr>
 <tr><td>100</td><td>800 kg</td></tr>
 </tbody></table></div>
+
+<p>Panelvan ve kamyonetlerde 104-121 arası değerler ve 109/107 gibi çift yazımlar görülür; <a href="/blog/hafif-ticari-lastik-secimi/">hafif ticari lastikte yük endeksi</a> tablosunu ayrıca hazırladık.</p>
 
 <h3>Hız endeksi harfleri</h3>
 <p>Harf, lastiğin kendi yükü altında dayanabileceği en yüksek hızı gösterir. Bu bir hedef değil, güvenlik payıdır.</p>

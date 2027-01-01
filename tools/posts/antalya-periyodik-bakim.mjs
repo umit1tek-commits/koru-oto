@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-periyodik-bakim',
   date: '2026-12-23',
-  modified: '2026-12-29',
+  modified: '2027-01-01',
   tag: 'Periyodik Bakım',
   title: "Antalya'da Periyodik Bakım: Kaç Ayda Bir Yapılır, Hangi Km'de Ne Değişir?",
   metaTitle: "Antalya Periyodik Bakım: Ne Zaman, Ne Değişir?",
@@ -108,7 +108,7 @@ Periyodik bakım çoğu araçta <strong>yılda bir veya 10.000–15.000 km'de bi
 <li><strong>Standart nikel buji:</strong> 20.000–30.000 km</li>
 <li><strong>Platin veya iridyum buji:</strong> 60.000–100.000 km</li>
 </ul>
-<p>Yılda ortalama 15.000 km yapıyorsanız bu, ilk grup için yaklaşık iki yıl, ikinci grup için dört ile altı yıl eder. Motorda tekleme, zor çalışma, çekişte azalma ve yakıt tüketiminde artış varsa süreyi beklemeden kontrol ettirin. Dizel motorlarda ateşleme bujisi yoktur; onlardaki kızdırma bujisi farklı bir parçadır ve yalnızca ilk çalıştırmaya yardım eder.</p>
+<p>Yılda ortalama 15.000 km yapıyorsanız bu, ilk grup için yaklaşık iki yıl, ikinci grup için dört ile altı yıl eder. Motorda tekleme, zor çalışma, çekişte azalma ve <a href="/blog/araba-neden-cok-yakar/">yakıt tüketiminde artış</a> varsa süreyi beklemeden kontrol ettirin. Dizel motorlarda ateşleme bujisi yoktur; onlardaki kızdırma bujisi farklı bir parçadır ve yalnızca ilk çalıştırmaya yardım eder.</p>
 
 <h2 id="antifriz">Antifriz ne işe yarar, Antalya'da gerekli mi?</h2>
 

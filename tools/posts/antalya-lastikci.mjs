@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-lastikci',
   date: '2026-12-15',
-  modified: '2026-12-31',
+  modified: '2027-01-01',
   tag: 'Lastik Rehberi',
   title: "Antalya Lastikçi Rehberi: Kepez'de Lastik Değişimi, Tamiri ve Doğru Lastik Seçimi",
   metaTitle: "Antalya Lastikçi Rehberi: Kepez'de Lastik Seçimi",
@@ -131,6 +131,7 @@ export default {
 <p>Koru Oto, Kepez Yeşil Antalya Sanayi Sitesi'nde hizmet veren bir <strong>LastikPark Extra</strong> noktasıdır. Lastikle ilgili işlemler mekanik servisle aynı çatı altında yapılır:</p>
 <ul>
 <li>Yaz, kış ve dört mevsim <a href="/#hizmetler">lastik satışı ve montajı</a></li>
+<li>Panelvan, minibüs ve kamyonet için <a href="/blog/hafif-ticari-lastik-secimi/">hafif ticari lastik</a></li>
 <li>Patlak ve hava kaçağı onarımı</li>
 <li>Balans ve rot ayarı</li>
 <li><a href="/blog/antalya-jant-dogrultma/">Jant doğrultma</a></li>

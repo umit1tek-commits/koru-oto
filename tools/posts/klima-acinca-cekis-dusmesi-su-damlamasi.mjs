@@ -1,6 +1,7 @@
 export default {
   slug: 'klima-acinca-cekis-dusmesi-su-damlamasi',
   date: '2026-12-31',
+  modified: '2027-01-01',
   tag: 'Klima',
   title: 'Klima Açınca Araba Neden Çekişten Düşer, Altına Neden Su Damlar?',
   metaTitle: 'Klima Açınca Araba Neden Çekişten Düşer?',
@@ -139,7 +140,7 @@ Klima kompresörü gücünü motordan aldığı için açıldığında <strong>h
 
 <h2 id="yakit">Klima yakıt tüketimini ne kadar artırır?</h2>
 
-<p>Tek bir oran vermek yanıltıcı olur. EPA'ya göre klima, çok sıcakta ve özellikle kısa yolculuklarda yakıt ekonomisini <strong>%25'ten fazla</strong> düşürebilir. Bu, en ağır koşulların rakamıdır; ılık havada etki daha küçüktür. Bunun nedeni, güneşte kızmış kabini soğutmanın yolun en pahalı dakikaları olmasıdır. Uzun yolda kabin bir kez soğuduktan sonra sistem çok daha az çalışır.</p>
+<p>Tek bir oran vermek yanıltıcı olur. EPA'ya göre klima, çok sıcakta ve özellikle kısa yolculuklarda yakıt ekonomisini <strong>%25'ten fazla</strong> düşürebilir. Bu, en ağır koşulların rakamıdır; ılık havada etki daha küçüktür. Bunun nedeni, güneşte kızmış kabini soğutmanın yolun en pahalı dakikaları olmasıdır. Uzun yolda kabin bir kez soğuduktan sonra sistem çok daha az çalışır. Artış klima kapalıyken de sürüyorsa <a href="/blog/araba-neden-cok-yakar/">arabanın çok yakma nedenlerine</a> bakın.</p>
 
 <p>Peki cam açmak daha mı tasarruflu? Oak Ridge Ulusal Laboratuvarı iki aracı ölçtü. Saatte 64-113 km arasında ikisi de klima en yüksek ayardayken, camlar açıkken olduğundan fazla yakıt harcadı. Toyota Corolla'da denge yaklaşık <strong>121 km/s</strong> hızda kuruldu; 129 km/s'de camı açmak daha pahalıya geldi. Büyük gövdeli Ford Explorer'da ise bu hızlarda bile klima daha çok yakıt harcattı. Yani düşük hızda cam açmak kazandırır, hız arttıkça aradaki fark kapanır. Yine de 40 derecede camı açık gitmek yorgunluk demektir; birkaç litre için dikkatinizden ödün vermeyin.</p>
 

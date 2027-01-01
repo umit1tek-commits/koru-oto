@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-kis-lastigi',
   date: '2026-12-21',
-  modified: '2026-12-23',
+  modified: '2027-01-01',
   tag: 'Kış Lastiği Rehberi',
   title: "Antalya'da Kış Lastiği Zorunlu mu? 2026–2027 Kuralları ve Lastik Seçimi",
   metaTitle: "Antalya'da Kış Lastiği Zorunlu mu? 2026–2027",
@@ -44,6 +44,8 @@ Antalya'da hususi otomobil için <strong>takvime bağlı bir kış lastiği zoru
 <tr><td>Kamyonet, minibüs, otomobil (yolcu veya eşya taşımacılığında)</td><td>Evet</td><td>Tüm lastikler</td><td>1,6 mm</td></tr>
 <tr><td>Hususi otomobil</td><td>Takvime bağlı zorunluluk yok</td><td>Öneri: tüm lastikler</td><td>1,6 mm</td></tr>
 </tbody></table></div>
+
+<p>Ticari aracınız için doğru lastiği seçerken <a href="/blog/hafif-ticari-lastik-secimi/">C işareti ve yük endeksini</a> de kontrol edin.</p>
 
 <h3>Valilik ek karar alabilir mi?</h3>
 <p>Evet. İl sınırları içinde uygulama yapılıp yapılmayacağını, ortalama yerel sıcaklıklara bakarak valilikler belirler. Valilikler süreyi başta ve sonda birer ay uzatabilir. Bu nedenle yalnızca Antalya'nın değil, gideceğiniz ilin duyurularına da bakın. Isparta, Burdur veya Konya'daki koşullar sahilden çok farklıdır.</p>

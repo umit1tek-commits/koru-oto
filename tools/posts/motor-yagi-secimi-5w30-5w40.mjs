@@ -1,6 +1,7 @@
 export default {
   slug: 'motor-yagi-secimi-5w30-5w40',
   date: '2026-12-30',
+  modified: '2027-01-01',
   tag: 'Motor Yağı',
   title: 'Motor Yağı Seçimi: 5W30 mu, 5W40 mı?',
   metaTitle: '5W30 mu 5W40 mı? Motor Yağı Seçim Rehberi',
@@ -121,7 +122,7 @@ export default {
 
 <p>"200 bini geçti, artık kalın yağ koyalım" önerisi sık duyulur. Kilometre tek başına yeterli bir gerekçe değildir. Yağ basıncı normal, eksiltme yok ve ses gelmiyorsa motor alıştığı yağla devam edebilir.</p>
 
-<p>Motor yağ eksiltiyorsa sıra şöyle olmalıdır:</p>
+<p>Motor yağ eksiltiyorsa (<a href="/blog/egzoz-dumani-beyaz-mavi-siyah/">egzozdan mavi duman</a> bunun işaretidir) sıra şöyle olmalıdır:</p>
 <ol>
 <li>Dışarı kaçak var mı? Karter tapası, filtre yuvası ve kapak contası kontrol edilir.</li>
 <li>Bin kilometrede ne kadar eksiliyor? Ölçüp not edin.</li>

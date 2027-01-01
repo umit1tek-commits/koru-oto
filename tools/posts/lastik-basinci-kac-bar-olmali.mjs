@@ -1,7 +1,7 @@
 export default {
   slug: 'lastik-basinci-kac-bar-olmali',
   date: '2026-12-25',
-  modified: '2026-12-29',
+  modified: '2027-01-01',
   tag: 'Lastik',
   title: 'Lastik Basıncı Kaç Bar Olmalı, Basınç Lambası Neden Yanar?',
   metaTitle: 'Lastik Basıncı Kaç Bar Olmalı? Lamba Neden Yanar',
@@ -127,13 +127,13 @@ Lastik basıncı, <strong>aracınızın etiketinde yazan bar değerinde</strong>
 <tr><td>Yakıt</td><td>Tüketim artar</td><td>Kazanç güvenlik kaybına değmez</td></tr>
 </tbody></table></div>
 
-<p>Continental'e göre basıncın yalnızca <strong>0,3 bar düşük</strong> olması yakıt tüketimini yaklaşık <strong>yüzde 1,5</strong> artırıyor. Aynı firma, beklenmedik lastik arızalarının yaklaşık yüzde 40'ının yetersiz şişirilmiş lastiklerden kaynaklandığını bildiriyor.</p>
+<p>Continental'e göre basıncın yalnızca <strong>0,3 bar düşük</strong> olması yakıt tüketimini yaklaşık <strong>yüzde 1,5</strong> artırıyor. Aynı firma, beklenmedik lastik arızalarının yaklaşık yüzde 40'ının yetersiz şişirilmiş lastiklerden kaynaklandığını bildiriyor. Basınç dışındaki etkenleri <a href="/blog/araba-neden-cok-yakar/">yakıt tüketimini artıran nedenler</a> yazısında sıraladık.</p>
 
 <h3>Aşınma izinden basıncı okuyun</h3>
 <p>Elinizi lastiğin üzerinde gezdirin ve üç bölgeyi karşılaştırın. Orta bölge silikse uzun süre yüksek basınçla, iki kenar birden silikse düşük basınçla kullanılmıştır. Yalnızca iç veya dış kenarın aşınması ise basınçtan çok <a href="/blog/antalya-rot-balans/">rot ayarına</a> işaret eder. Basıncı düzeltmek eski aşınmayı geri getirmez, fakat yenisini durdurur. Diğer izler için <a href="/blog/lastik-asinmasi-rotasyon/">lastik aşınması rehberimize</a> bakın.</p>
 
 <h3>Ebat değiştirdiyseniz hangi değer?</h3>
-<p>Etikette yalnızca fabrikanın izin verdiği ebatlar yazar. Farklı bir jant ve lastik takılıysa listedeki değer artık birebir geçerli olmayabilir, çünkü yanağı daha ince lastik aynı yükü farklı basınçta taşır. Bu durumda tahmin yürütmeyin; ruhsatı ve lastiğin yük endeksini lastikçiye gösterin. Küçük tip stepnenin basıncı da normal lastikten çok daha yüksektir ve kendi yanağında yazar. Onu diğer lastiklerle aynı değere ayarlamak, ihtiyaç anında güvensiz bir lastikle yola çıkmak demektir.</p>
+<p>Etikette yalnızca fabrikanın izin verdiği ebatlar yazar. Farklı bir jant ve lastik takılıysa listedeki değer artık birebir geçerli olmayabilir, çünkü yanağı daha ince lastik aynı yükü farklı basınçta taşır. Bu durumda tahmin yürütmeyin; ruhsatı ve lastiğin yük endeksini lastikçiye gösterin. Küçük tip stepnenin basıncı da normal lastikten çok daha yüksektir ve kendi yanağında yazar. Onu diğer lastiklerle aynı değere ayarlamak, ihtiyaç anında güvensiz bir lastikle yola çıkmak demektir. Panelvan ve kamyonetlerde değerler çok daha yüksektir; örnekleri <a href="/blog/hafif-ticari-lastik-secimi/">hafif ticari lastik rehberinde</a>.</p>
 
 <h2 id="azot">Azot basmak gerekli mi?</h2>
 <p>Normal hava zaten yaklaşık yüzde 78 azottur. Saf azot basıncın biraz daha yavaş düşmesine yardımcı olabilir, ama kontrol ihtiyacını ortadan kaldırmaz. Günlük kullanımda düzenli ölçülen normal hava yeterlidir. Azotlu lastiğe yolda normal hava eklemekte de sakınca yoktur; eksik basınçla devam etmek çok daha risklidir.</p>

@@ -1,7 +1,7 @@
 export default {
   slug: 'araba-ikaz-lambalari-anlamlari',
   date: '2026-12-25',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   tag: 'Arıza Rehberi',
   title: 'Araba İkaz Lambaları ve Anlamları: Hangisinde Durmalısınız?',
   metaTitle: 'Araba İkaz Lambaları ve Anlamları: Ne Yapmalı?',
@@ -82,7 +82,7 @@ export default {
 <div class="note"><strong>Dikkat:</strong> Hata kodunu sildirmek onarım değildir. Kod, servisin elindeki en değerli ipucudur. Önce okunmalı, neden giderildikten sonra silinmelidir.</div>
 
 <h3>Lamba yanıyor ama araç normal çalışıyor</h3>
-<p>Bu çok yaygındır ve kontrolün ertelenmesinin de baş nedenidir. Arızalı bir sensör, motorun yedek değerlerle çalışmasına yol açar. Fark etmediğiniz hâlde yakıt tüketimi artar, egzoz sistemi yıpranır. Asıl risk ise başkadır: lamba zaten yandığı için ikinci ve daha ciddi bir arızayı göremezsiniz.</p>
+<p>Bu çok yaygındır ve kontrolün ertelenmesinin de baş nedenidir. Arızalı bir sensör, motorun yedek değerlerle çalışmasına yol açar. Fark etmediğiniz hâlde yakıt tüketimi artar, egzoz sistemi yıpranır. Asıl risk ise başkadır: lamba zaten yandığı için ikinci ve daha ciddi bir arızayı göremezsiniz. Tüketim artışının diğer nedenleri: <a href="/blog/araba-neden-cok-yakar/">araba neden çok yakar?</a></p>
 
 <h2 id="sari">Diğer sarı ikaz lambaları</h2>
 

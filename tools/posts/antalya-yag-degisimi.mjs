@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-yag-degisimi',
   date: '2026-12-16',
-  modified: '2026-12-30',
+  modified: '2027-01-01',
   tag: 'Yağ Değişimi Rehberi',
   title: "Antalya Yağ Değişimi Rehberi: Kaç Km'de Yapılır, Hangi Yağ Seçilir?",
   metaTitle: 'Antalya Yağ Değişimi: Ne Zaman, Hangi Yağ?',
@@ -122,7 +122,7 @@ export default {
 <li>Tekrar çekip yağın izine bakın. Seviye alt ve üst çizgi arasında olmalıdır.</li>
 <li>Seviye düşükse kılavuzdaki yağdan azar azar ekleyin, üst çizgiyi geçmeyin.</li>
 </ol>
-<p>Bazı yeni modellerde çubuk yoktur, seviye gösterge ekranından okunur. Yağ sürekli eksiliyorsa ya dışarıya kaçak vardır ya da motor yağ yakıyordur; eklemeye devam etmek yerine sebebi araştırılmalıdır. Yağın sütlü kahve rengine dönmesi ise su karıştığını düşündürür ve beklemeden kontrol gerektirir.</p>
+<p>Bazı yeni modellerde çubuk yoktur, seviye gösterge ekranından okunur. Yağ sürekli eksiliyorsa ya dışarıya kaçak vardır ya da motor yağ yakıyordur; eklemeye devam etmek yerine sebebi araştırılmalıdır. Yağın sütlü kahve rengine dönmesi ise su karıştığını düşündürür ve beklemeden kontrol gerektirir. Eksilmeye mavi duman eşlik ediyorsa <a href="/blog/egzoz-dumani-beyaz-mavi-siyah/">egzoz dumanının renkleri</a> yazımız ne yapacağınızı anlatıyor.</p>
 
 <h3>Farklı marka yağlar karıştırılır mı?</h3>
 <p>Acil durumda seviyeyi tamamlamak için aynı viskozite ve sınıftaki başka bir marka eklenebilir. Motoru yağsız çalıştırmaktan çok daha iyidir. Ancak bunu kalıcı bir çözüm olarak görmeyin ve ilk fırsatta yağı tamamen yenileyin.</p>

@@ -1,7 +1,7 @@
 export default {
   slug: 'araba-neden-hararet-yapar',
   date: '2026-12-24',
-  modified: '2026-12-25',
+  modified: '2027-01-01',
   tag: 'Arıza Rehberi',
   title: 'Araba Neden Hararet Yapar? Belirtileri ve Yolda Yapmanız Gerekenler',
   metaTitle: 'Araba Neden Hararet Yapar? Ne Yapmalısınız?',
@@ -48,7 +48,7 @@ Araba, motorun ürettiği ısı dışarı atılamadığında hararet yapar. En s
 <div class="note"><strong>Yanık tehlikesi:</strong> Soğutma sistemi basınç altında çalışır. Sıcakken açılan kapaktan kaynar sıvı ve buhar fışkırır. Kalın bez veya eldiven yeterli bir koruma değildir; motorun soğumasını bekleyin.</div>
 
 <h3>Yola devam edilir mi?</h3>
-<p>Seviye normal, kaçak yok ve motor yeniden çalıştığında ibre yerinde duruyorsa en yakın servise kadar yavaşça gidebilirsiniz. Gözünüz göstergede olsun. Seviye hızla düşüyorsa, ibre tekrar yükseliyorsa veya egzozdan yoğun beyaz duman çıkıyorsa aracı sürmeyin. Çekici masrafı, hasarlı bir motorun yanında küçük kalır.</p>
+<p>Seviye normal, kaçak yok ve motor yeniden çalıştığında ibre yerinde duruyorsa en yakın servise kadar yavaşça gidebilirsiniz. Gözünüz göstergede olsun. Seviye hızla düşüyorsa, ibre tekrar yükseliyorsa veya egzozdan yoğun beyaz duman çıkıyorsa aracı sürmeyin. Çekici masrafı, hasarlı bir motorun yanında küçük kalır. Zararsız buharı tehlikeli dumandan ayırmak için <a href="/blog/egzoz-dumani-beyaz-mavi-siyah/">egzozdan beyaz duman neden çıkar</a> bölümüne bakın.</p>
 
 <h3>Kaloriferi açmak işe yarar mı?</h3>
 <p>Hemen duramayacağınız bir yerdeyseniz kaloriferi en sıcak ve en yüksek kademede açmak motordaki ısının bir bölümünü kabine alır. Bu, güvenli bir yere ulaşana kadar kullanılan geçici bir önlemdir; onarımın yerini tutmaz.</p>
