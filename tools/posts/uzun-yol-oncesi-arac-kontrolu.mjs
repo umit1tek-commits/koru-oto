@@ -1,7 +1,7 @@
 export default {
   slug: 'uzun-yol-oncesi-arac-kontrolu',
   date: '2026-12-24',
-  modified: '2027-01-01',
+  modified: '2027-01-02',
   tag: 'Yol Hazırlığı',
   title: 'Uzun Yol Öncesi Araç Kontrolü: Yola Çıkmadan Araçta Nelere Bakılır?',
   metaTitle: 'Uzun Yol Öncesi Araç Kontrolü: Nelere Bakılır?',
@@ -72,7 +72,7 @@ Uzun yoldan <strong>en az bir hafta önce</strong> lastikleri, frenleri, ön tak
 <li><strong>Yağ seviyesi:</strong> Düz zeminde, motor kapandıktan birkaç dakika sonra çubukta alt ve üst çizgi arasında olmalı.</li>
 <li><strong>Antifriz:</strong> Motor soğukken genleşme kabından bakın. Kapağı sıcak motorda açmayın.</li>
 <li><strong>Fren hidroliği:</strong> Seviye alt çizgiye yakınsa yalnızca ekleme yapmayın, nedenini sorun.</li>
-<li><strong>Cam suyu ve silecek:</strong> Silecek iz bırakıyorsa değiştirin.</li>
+<li><strong>Cam suyu ve silecek:</strong> Silecek iz bırakıyorsa değiştirin; <a href="/blog/silecek-degisimi-ses-iz-birakma/">ses, iz ve titreme nedenleri</a> ayrı yazımızda.</li>
 <li><strong>Aydınlatma:</strong> Kısa ve uzun far, stop, sinyal, geri vites ve sis farını bir yardımcıyla deneyin.</li>
 <li><strong>Zemin:</strong> Gece park edilen yerde taze leke var mı?</li>
 <li><strong>Gösterge:</strong> Kontak açıldığında yanan ikaz lambaları motor çalışınca sönmelidir.</li>

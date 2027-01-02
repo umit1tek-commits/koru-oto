@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-periyodik-bakim',
   date: '2026-12-23',
-  modified: '2027-01-01',
+  modified: '2027-01-02',
   tag: 'Periyodik Bakım',
   title: "Antalya'da Periyodik Bakım: Kaç Ayda Bir Yapılır, Hangi Km'de Ne Değişir?",
   metaTitle: "Antalya Periyodik Bakım: Ne Zaman, Ne Değişir?",
@@ -77,7 +77,7 @@ Periyodik bakım çoğu araçta <strong>yılda bir veya 10.000–15.000 km'de bi
 <li>Lastiklerde diş derinliği, yaş ve hava basıncı</li>
 <li>Antifriz, fren hidroliği ve cam suyu seviyesi</li>
 <li>Motor altında yağ veya su kaçağı kontrolü</li>
-<li>Far, stop, sinyal ve silecek kontrolü</li>
+<li>Far, stop, sinyal ve <a href="/blog/silecek-degisimi-ses-iz-birakma/">silecek</a> kontrolü</li>
 <li>Bakım göstergesinin sıfırlanması ve işlemin kayda geçirilmesi</li>
 </ol>
 
@@ -99,7 +99,7 @@ Periyodik bakım çoğu araçta <strong>yılda bir veya 10.000–15.000 km'de bi
 <p>Bu bakımın en önemli kalemi trigerdir. Kayış belirti vermeden kopabilir ve birçok motorda supapların pistona çarpmasına yol açar. Kilometre ve yıl sınırlarını <a href="/blog/antalya-triger-degisimi/">triger değişimi rehberimizde</a> anlattık. Kavrama kaçırıyorsa <a href="/blog/antalya-baski-balata/">baskı balata</a> kontrolü de aynı döneme alınabilir. Kilometreye göre ayrıntılı liste: <a href="/blog/agir-bakim-60-90-120-bin/">60, 90 ve 120 bin bakımında neler yapılır</a>.</p>
 
 <h3>İkinci el araç aldıysanız</h3>
-<p>Bakım geçmişini belgeyle doğrulayamıyorsanız, yapılmamış kabul edin. Önce yağ ve filtreleri yenileyin, sonra triger setinin yaşını araştırın. "Yakın zamanda değişti" sözü, faturası yoksa bir bilgi değildir.</p>
+<p>Bakım geçmişini belgeyle doğrulayamıyorsanız, yapılmamış kabul edin. Önce yağ ve filtreleri yenileyin, sonra triger setinin yaşını araştırın. "Yakın zamanda değişti" sözü, faturası yoksa bir bilgi değildir. Sıralı liste: <a href="/blog/ikinci-el-arac-ilk-bakim/">ikinci el araçta ilk bakım</a>.</p>
 
 <h2 id="buji">Buji değişimi kaç yılda bir yapılır?</h2>
 

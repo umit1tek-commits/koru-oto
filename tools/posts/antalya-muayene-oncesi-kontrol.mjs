@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-muayene-oncesi-kontrol',
   date: '2026-12-22',
-  modified: '2026-12-31',
+  modified: '2027-01-02',
   tag: 'Muayene Rehberi',
   title: 'Araç Muayene Öncesi Kontrol: Antalya İçin Hazırlık Rehberi',
   metaTitle: 'Araç Muayene Öncesi Kontrol Listesi: Antalya',
@@ -126,7 +126,7 @@ Muayeneden önce en çok <strong>frenleri, lambaları, lastikleri ve ön takım�
 <p>Sıcak ve güneşli iklim bazı parçaları başka illere göre daha çabuk yıpratır. Yılın büyük bölümünü açıkta park ederek geçiren araçlarda şu noktalara özellikle bakın:</p>
 <ul>
 <li><strong>Far camı:</strong> Güneş plastiği sarartır ve matlaştırır. Mat far ışığı azaltır, muayenede de kusur olarak yazılabilir.</li>
-<li><strong>Silecek lastiği:</strong> Uzun yaz boyunca kullanılmadığı için sertleşir. Sorun ilk yağmurda veya muayenede ortaya çıkar.</li>
+<li><strong><a href="/blog/silecek-degisimi-ses-iz-birakma/">Silecek lastiği</a>:</strong> Uzun yaz boyunca kullanılmadığı için sertleşir. Sorun ilk yağmurda veya muayenede ortaya çıkar.</li>
 <li><strong>Lastik yanağı:</strong> Dişi iyi görünen eski bir lastikte ince çatlaklar olabilir. Üretim tarihini nasıl okuyacağınızı <a href="/blog/antalya-lastikci/">lastikçi rehberimizde</a> anlattık.</li>
 <li><strong>Kauçuk körük ve burçlar:</strong> Yırtık körük içeri toz alır ve parçanın ömrünü kısaltır.</li>
 </ul>
@@ -155,7 +155,7 @@ Muayeneden önce en çok <strong>frenleri, lambaları, lastikleri ve ön takım�
 <p>Sonuç emniyetsiz ise aracı kullanarak servise götürmek yerine çekici çağırmak daha güvenlidir.</p>
 
 <h3>İkinci el araç alırken muayene yeterli mi?</h3>
-<p>Geçerli muayene, aracın o gün temel güvenlik kontrolünden geçtiğini gösterir. Motorun, debriyajın veya trigerin durumunu garanti etmez. Muayenesi yeni bile olsa satın almadan önce ayrı bir mekanik kontrol yaptırın.</p>
+<p>Geçerli muayene, aracın o gün temel güvenlik kontrolünden geçtiğini gösterir. Motorun, debriyajın veya trigerin durumunu garanti etmez. Muayenesi yeni bile olsa satın almadan önce ayrı bir mekanik kontrol yaptırın. Satın aldıktan sonrası için <a href="/blog/ikinci-el-arac-ilk-bakim/">ilk bakım rehberimize</a> bakın.</p>
 
 <h2 id="ne-zaman">Muayene ne zaman yapılır, gecikirse ne olur?</h2>
 <p>Hususi otomobilde ilk muayene tescilden üç yıl sonra, ardından iki yılda bir yapılır. Ticari araçlarda aralık daha kısadır. Süresi geçen her ay için muayene ücretinin yüzde 5'i oranında gecikme bedeli eklenir.</p>

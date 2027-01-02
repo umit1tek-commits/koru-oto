@@ -1,7 +1,7 @@
 export default {
   slug: 'antalya-dort-mevsim-yaz-lastigi',
   date: '2026-12-23',
-  modified: '2026-12-31',
+  modified: '2027-01-02',
   tag: 'Lastik Seçimi',
   title: "Antalya'da Dört Mevsim Lastik mi, Yaz Lastiği mi? Kullanımınıza Göre Seçim",
   metaTitle: "Antalya'da 4 Mevsim mi, Yaz Lastiği mi?",
@@ -63,7 +63,7 @@ Aracınız yılın tamamında <strong>yalnızca sahilde</strong> kullanılıyors
 <p>Bu durum dört mevsim lastiğin Antalya'da kullanılamayacağı anlamına gelmez. Kısa mesafeli, düşük hızlı şehir içi kullanımda fark sınırlı kalır. Fark; dolu bagajla, otoyol hızında ve öğle sıcağında yapılan uzun yolculuklarda büyür.</p>
 
 <h3>Kısa ve şiddetli yağmur</h3>
-<p>Sahilde kışın asıl risk kar değil, birikmiş sudur. Burada lastiğin tipinden önce diş derinliği gelir. Dişi iyi durumda bir yaz lastiği, dişi bitmiş bir dört mevsim lastikten daha güvenlidir. Yasal alt sınır 1,6 mm'dir; yaz lastiğinde değişimi 3 mm civarında planlamak önerilir.</p>
+<p>Sahilde kışın asıl risk kar değil, birikmiş sudur. Burada lastiğin tipinden önce diş derinliği gelir. Dişi iyi durumda bir yaz lastiği, dişi bitmiş bir dört mevsim lastikten daha güvenlidir. Yasal alt sınır 1,6 mm'dir; yaz lastiğinde değişimi 3 mm civarında planlamak önerilir. Fren mesafesi farkını <a href="/blog/yagmurda-kizaklama-lastik-dis-derinligi/">suda kızaklama</a> yazımızda rakamlarla verdik.</p>
 
 <h3>Bir saat ötedeki kış</h3>
 <p>Korkuteli, Elmalı ve Akseki yönünde kış şartları sahilden tamamen farklıdır. Sabah 15 derecede yola çıkıp öğlen buzlu bir geçide ulaşabilirsiniz. Yaz lastiği bu geçitte güvenli değildir. Dört mevsim lastiği Antalya'da mantıklı kılan asıl sebep budur.</p>

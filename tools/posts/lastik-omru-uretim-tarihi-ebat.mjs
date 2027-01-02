@@ -1,7 +1,7 @@
 export default {
   slug: 'lastik-omru-uretim-tarihi-ebat',
   date: '2026-12-23',
-  modified: '2027-01-01',
+  modified: '2027-01-02',
   tag: 'Lastik Bilgisi',
   title: 'Lastik Ömrü Kaç Yıl? Üretim Tarihi ve Lastik Ebadı Nasıl Okunur?',
   metaTitle: 'Lastik Ömrü Kaç Yıl? Üretim Tarihi ve Ebat',
@@ -141,7 +141,7 @@ Binek lastiği ortalama <strong>4–6 yıl veya 40.000–65.000 km</strong> kull
 
 <h2 id="dis-derinligi">Lastik diş derinliği kaç mm olmalı?</h2>
 
-<p>Yeni bir binek lastiğinde diş derinliği ortalama <strong>8 mm</strong>'dir. Türkiye'de otomobiller için yasal alt sınır <strong>1,6 mm</strong>'dir. Arada güvenliğin azaldığı bir bölge vardır:</p>
+<p>Yeni bir binek lastiğinde diş derinliği ortalama <strong>8 mm</strong>'dir. Türkiye'de otomobiller için yasal alt sınır <strong>1,6 mm</strong>'dir. Arada güvenliğin azaldığı bir bölge vardır (ayrıntı: <a href="/blog/yagmurda-kizaklama-lastik-dis-derinligi/">yağmurda araba neden kayar</a>):</p>
 
 <div class="tablewrap"><table>
 <thead><tr><th>Ölçüm</th><th>Durum</th><th>Ne yapmalı?</th></tr></thead>

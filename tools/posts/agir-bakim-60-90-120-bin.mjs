@@ -1,7 +1,7 @@
 export default {
   slug: 'agir-bakim-60-90-120-bin',
   date: '2026-12-29',
-  modified: '2026-12-30',
+  modified: '2027-01-02',
   tag: 'Bakım Rehberi',
   title: 'Ağır Bakım: 60, 90, 100 ve 120 Bin Bakımında Neler Yapılır?',
   metaTitle: 'Ağır Bakım: 60, 90, 120 Bin Bakımında Ne Değişir',
@@ -109,7 +109,7 @@ Ağır bakım, yağ ve filtreye ek olarak <strong>uzun ömürlü parçaların</s
 </tbody></table></div>
 
 <h3>İkinci el araç aldıysanız</h3>
-<p>Kilometresi 100 bine yakın bir araçta ilk iş, önceki sahibin faturalarını bir sıraya koymaktır. Boş kalan yerler yapılacak listenizdir. Fatura yoksa yağ, filtre ve fren hidroliğiyle başlayın, ardından trigerin durumunu araştırın. Böylece aracın takvimini kendi belgenizle yeniden başlatmış olursunuz.</p>
+<p>Kilometresi 100 bine yakın bir araçta ilk iş, önceki sahibin faturalarını bir sıraya koymaktır. Boş kalan yerler yapılacak listenizdir. Fatura yoksa yağ, filtre ve fren hidroliğiyle başlayın, ardından trigerin durumunu araştırın. Böylece aracın takvimini kendi belgenizle yeniden başlatmış olursunuz. İlk gün, ilk hafta ve ilk ay planı <a href="/blog/ikinci-el-arac-ilk-bakim/">ikinci el araç rehberinde</a>.</p>
 
 <h2 id="sira">Bütçe sınırlıysa hangi sırayla?</h2>
 
